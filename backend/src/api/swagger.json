@@ -1,0 +1,275 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Blostem Fixed Deposit Platform API",
+    "description": "Production-ready backend API documentation for FD Discovery, Portfolio Management, Compounding Calculations, and Chatbot Onboarding.",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "http://localhost:8000/v3",
+      "description": "Local development server"
+    }
+  ],
+  "paths": {
+    "/auth/login": {
+      "post": {
+        "summary": "Authenticate user",
+        "description": "Verifies pre-seeded user mobile and PAN credentials.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["mobile", "pan"],
+                "properties": {
+                  "mobile": { "type": "string", "example": "9876543210" },
+                  "pan": { "type": "string", "example": "ABGPG1234H" }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Authentication successful",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AuthResponse"
+                }
+              }
+            }
+          },
+          "404": { "description": "User details not found" }
+        }
+      }
+    },
+    "/auth/register": {
+      "post": {
+        "summary": "Register new user",
+        "description": "Saves new user details and generates JWT credentials.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["name", "pan", "mobile", "dob", "email"],
+                "properties": {
+                  "name": { "type": "string", "example": "SANDEEP GARG" },
+                  "pan": { "type": "string", "example": "ABGPG1234H" },
+                  "mobile": { "type": "string", "example": "9876543210" },
+                  "dob": { "type": "string", "example": "1985-05-12" },
+                  "email": { "type": "string", "example": "sandeep.garg@gmail.com" }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Registration successful",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AuthResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/user/profile": {
+      "get": {
+        "summary": "Get authenticated user profile",
+        "security": [{ "BearerAuth": [] }],
+        "responses": {
+          "200": {
+            "description": "Profile data retrieved",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "success": { "type": "boolean", "example": true },
+                    "user": { "$ref": "#/components/schemas/User" }
+                  }
+                }
+              }
+            }
+          },
+          "401": { "description": "Unauthorized access token" }
+        }
+      }
+    },
+    "/fd/search": {
+      "get": {
+        "summary": "Search Fixed Deposits",
+        "description": "List all active banks/NBFCs matching filter criteria.",
+        "parameters": [
+          { "name": "bankId", "in": "query", "schema": { "type": "string" } },
+          { "name": "type", "in": "query", "schema": { "type": "string", "enum": ["all", "BANK", "NBFC"] } },
+          { "name": "depositAmount", "in": "query", "schema": { "type": "number" } },
+          { "name": "minRate", "in": "query", "schema": { "type": "number" } },
+          { "name": "isSeniorCitizen", "in": "query", "schema": { "type": "boolean" } }
+        ],
+        "responses": {
+          "200": {
+            "description": "FD products retrieved",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "success": { "type": "boolean", "example": true },
+                    "products": {
+                      "type": "array",
+                      "items": { "$ref": "#/components/schemas/FDProduct" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/fd/calculate": {
+      "post": {
+        "summary": "Compound calculator yield",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["amount", "rate", "tenureMonths", "compoundingFrequency"],
+                "properties": {
+                  "amount": { "type": "number", "example": 100000 },
+                  "rate": { "type": "number", "example": 8.5 },
+                  "tenureMonths": { "type": "number", "example": 12 },
+                  "compoundingFrequency": { "type": "string", "enum": ["SIMPLE", "CUMULATIVE", "MONTHLY", "QUARTERLY"], "example": "CUMULATIVE" }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Calculations compiled",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "success": { "type": "boolean", "example": true },
+                    "calculation": { "$ref": "#/components/schemas/Calculation" }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/chat/message": {
+      "post": {
+        "summary": "Send chatbot prompt",
+        "description": "Routes query to intent parser or feeds onboarding flow.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["message"],
+                "properties": {
+                  "message": { "type": "string", "example": "compare unity and bajaj finance" }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Message successfully parsed and routed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "success": { "type": "boolean", "example": true },
+                    "response": {
+                      "type": "object",
+                      "properties": {
+                        "message": { "type": "string" },
+                        "widget": { "type": "string" },
+                        "data": { "type": "object" },
+                        "token": { "type": "string" }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "BearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "bearerFormat": "JWT"
+      }
+    },
+    "schemas": {
+      "User": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "pan": { "type": "string" },
+          "mobile": { "type": "string" },
+          "dob": { "type": "string" },
+          "email": { "type": "string" }
+        }
+      },
+      "AuthResponse": {
+        "type": "object",
+        "properties": {
+          "success": { "type": "boolean" },
+          "user": { "$ref": "#/components/schemas/User" },
+          "accessToken": { "type": "string" },
+          "refreshToken": { "type": "string" }
+        }
+      },
+      "FDProduct": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "min_amount": { "type": "number" },
+          "max_amount": { "type": "number" },
+          "type": { "type": "string" },
+          "rates_range": { "type": "string" },
+          "tenures_range": { "type": "string" }
+        }
+      },
+      "Calculation": {
+        "type": "object",
+        "properties": {
+          "principal": { "type": "number" },
+          "rate": { "type": "number" },
+          "interestEarned": { "type": "number" },
+          "maturityAmount": { "type": "number" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1145 @@
+[
+  [
+    "ed14bfff-2067-4693-b92c-f3791713c8ee",
+    "38880934-49c5-4116-a4c1-fb8ac91ae9c3",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "panCard",
+    "[]",
+    "2025-12-30 19:51:21.738+00",
+    "2026-01-06 18:28:28.805+00"
+  ],
+  [
+    "6ba4e181-24e2-455f-964e-4598fb0f5010",
+    "45c947dc-e0cb-43fb-a1c7-af40b3e96f9c",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "aadhaarVerificationResponse",
+    "[{\"id\": \"ea8665d5-0808-4970-86d5-8db5d98ed161\", \"answer\": \"If verification fails while booking with Shivalik, check your mobile link or contact JIO support for help.\", \"question\": \"What happens if Aadhaar verification fails?\"}, {\"id\": \"f415856d-33d0-403e-a078-af635532ea2d\", \"answer\": \"Once verified on JIO, your KYC for Shivalik is valid for 15 years as per regulatory guidelines. For any assistance, you can contact JIO support.\", \"question\": \"How long is my KYC valid?\"}, {\"id\": \"554d7676-0c8f-4d41-9d08-37c464bdc132\", \"answer\": \"A name mismatch will block your Shivalik booking on JIO; please ensure both documents have the same name.\", \"question\": \"What if my Aadhaar and PAN names mismatch?\"}, {\"id\": \"cab5d071-822b-4ee7-be2f-cc8e67645db7\", \"answer\": \"No, a physical copy is not needed on JIO; we use digital OTP-based verification for Shivalik FDs. For any assistance, you can contact JIO support.\", \"question\": \"Do I need a physical Aadhaar copy?\"}, {\"id\": \"304f635f-9980-48d8-a510-8704e84e0434\", \"answer\": \"If verification fails for your Shivalik FD on JIO, ensure your mobile number is linked to your Aadhaar. For any assistance, you can contact JIO support.\", \"question\": \"What if my Aadhaar verification fails?\"}]",
+    "2026-04-07 12:56:26.401+00",
+    "2026-04-07 14:14:18.899+00"
+  ],
+  [
+    "d68e3f39-423c-4886-afd7-b4f64d0a9567",
+    "b93f6272-36ff-4758-8d13-a052e7403bd1",
+    "fd887134-ad8b-4c36-b105-44261aec691e",
+    "generalFaq",
+    "[{\"id\": \"b6266e9f-dd47-4875-b41b-f7af2f130814\", \"answer\": \"This is a general answer.\", \"question\": \"This is a general question2?\"}, {\"id\": \"595950b8-4b08-49aa-93f7-0f076888d237\", \"answer\": \"This is a general answer.\", \"question\": \"This is a general question?\"}]",
+    "2025-09-24 10:19:14.348+00",
+    "2026-01-06 18:30:05.348+00"
+  ],
+  [
+    "00d34ccf-b14b-491d-ad94-c30014adf40e",
+    "b93f6272-36ff-4758-8d13-a052e7403bd1",
+    "fd887134-ad8b-4c36-b105-44261aec691e",
+    "Home",
+    "[]",
+    "2025-09-18 12:20:55.01+00",
+    "2025-09-22 11:26:15.964+00"
+  ],
+  [
+    "5d73f76f-11bd-48c4-b3ba-b2cab37ea0aa",
+    "38880934-49c5-4116-a4c1-fb8ac91ae9c3",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "mobileVerification",
+    "[{\"id\": \"63507fef-740d-4774-afc6-771de94687ef\", \"answer\": \"&lt;p>test&lt;/p>\", \"question\": \"test\"}]",
+    "2025-12-30 19:52:38.339+00",
+    "2025-12-30 19:52:38.339+00"
+  ],
+  [
+    "4488d564-8d1e-451a-9c44-68d166feb74f",
+    "bc5844dc-19b9-44c3-8c86-53976c746988",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "mobileVerification",
+    "[{\"id\": \"414722f3-89e6-4dbd-a525-ef90d99ec5d7\", \"answer\": \"&lt;p>test1&lt;/p>\", \"question\": \"test1\"}]",
+    "2025-12-30 19:56:32.226+00",
+    "2025-12-30 19:56:32.226+00"
+  ],
+  [
+    "3b4d4a8a-467c-4aec-b193-c7bf84c8ebce",
+    "38880934-49c5-4116-a4c1-fb8ac91ae9c3",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "aadhaarVerificationResponse",
+    "[{\"id\": \"7e7d0c84-a116-4a44-804a-eadeae7059c7\", \"answer\": \"&lt;p>test&lt;/p>\", \"question\": \"test\"}]",
+    "2025-12-30 20:00:22.207+00",
+    "2025-12-30 20:00:22.207+00"
+  ],
+  [
+    "b919158b-4b8f-4eed-a9ca-2fe1d7dafd71",
+    "45c947dc-e0cb-43fb-a1c7-af40b3e96f9c",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "homePage",
+    "[{\"id\": \"d1170334-73ba-4f8a-8621-22fffe7bec2e\", \"answer\": \"On JIO, you can invest in Unity with a minimum of ₹1,000 and up to ₹2 Crore.\", \"question\": \"What is the investment limit for Unity?\"}, {\"id\": \"096acd55-5bc6-48e5-a557-dad407c3aeb3\", \"answer\": \"For Unity FDs booked via JIO, interest is paid at maturity, monthly, or quarterly (for 6m+ tenures).\", \"question\": \"How is interest paid for Unity FDs?\"}, {\"id\": \"d19947d6-1c4f-4bf7-abac-222f7fb8dc55\", \"answer\": \"Yes, all Unity FDs on JIO are RBI-regulated and insured by DICGC up to ₹5 Lakh per depositor.\", \"question\": \"Is my Unity investment safe?\"}, {\"id\": \"a43143ba-8a02-4f3c-bbe1-c26fd017d463\", \"answer\": \"On JIO, you can invest in Unity with min ₹1,000 and  max ₹2 Crore. For any assistance, you can contact JIO support.\", \"question\": \"What is the investment limit for Unity FDs?\"}, {\"id\": \"eb1e7ab7-6af2-4449-b9e2-c27ca59d6c40\", \"answer\": \"For Unity FDs on JIO, the  payout = maturity / monthly / quarterly (for 6m+ tenures). For any assistance, you can contact JIO support.\", \"question\": \"What interest payout options does Unity offer?\"}, {\"id\": \"fe374a1a-8f57-4be8-9d28-4b339833402e\", \"answer\": \"Yes, Unity FDs on JIO are RBI regulated and insured up to ₹5 Lakh by DICGC. For any assistance, you can contact JIO support.\", \"question\": \"Is it safe to invest in Unity Bank?\"}]",
+    "2026-04-07 12:56:26.414+00",
+    "2026-04-07 14:14:18.911+00"
+  ],
+  [
+    "840c5e64-b648-4746-ab38-f89011684be0",
+    "6c7bff80-38bd-442c-8d75-28a286fcf6a0",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "landingPage",
+    "[{\"id\": \"ecd0be0e-60ff-40d7-8663-2d5fd86d9eec\", \"answer\": \"This is a Test Answer…\", \"question\": \"This is a test Question?\"}]",
+    "2026-01-06 18:47:54.517+00",
+    "2026-01-06 19:05:26.353+00"
+  ],
+  [
+    "8c42322e-eccb-4b5c-8406-29d0bbe71c38",
+    "fd887134-ad8b-4c36-b105-45261aec691e",
+    "fd887134-ad8b-4c36-b105-44261aec691e",
+    "Home",
+    "[{\"id\": \"d2ca78b7-8efc-4531-b2dc-71dfa809ed09\", \"answer\": \"&lt;p>question&lt;/p>\", \"screen\": \"Home\", \"issuerId\": \"fd887134-ad8b-4c36-b105-44261aec691e\", \"question\": \"question\", \"partnerId\": \"fd887134-ad8b-4c36-b105-45261aec691e\"}]",
+    "2025-09-18 12:10:31.058+00",
+    "2025-12-30 20:16:53.926+00"
+  ],
+  [
+    "0e78ef18-ea58-4d41-b502-8d3b9e0e4bcd",
+    "108eed0e-6737-436b-b3f7-cebcfc93ef95",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "homePage",
+    "[]",
+    "2025-09-22 11:23:06.5+00",
+    "2025-12-30 20:19:16.719+00"
+  ],
+  [
+    "dff5ab95-6c96-48d7-a894-27c5698ede53",
+    "108eed0e-6737-436b-b3f7-cebcfc93ef95",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "home",
+    "[{\"id\": \"61d0e78b-2638-4c74-9344-aa70b1857da6\", \"answer\": \"This is a test answer.\", \"question\": \"this is a test question?\"}]",
+    "2025-09-22 11:20:20.092+00",
+    "2025-12-30 20:19:32.487+00"
+  ],
+  [
+    "ea062a66-772a-4caf-a87a-cc354f155d5c",
+    "45c947dc-e0cb-43fb-a1c7-af40b3e96f9c",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "aadhaarVerificationResponse",
+    "[{\"id\": \"d696b95b-1634-4d0b-a5ac-81d0a781c66d\", \"answer\": \"If verification fails while booking with Unity, check your mobile link or contact JIO support for help.\", \"question\": \"What happens if Aadhaar verification fails?\"}, {\"id\": \"236ea84e-5707-456c-8998-f7f435c74ddd\", \"answer\": \"Once verified on JIO, your KYC for Unity is valid for 15 years as per regulatory guidelines. For any assistance, you can contact JIO support.\", \"question\": \"How long is my KYC valid?\"}, {\"id\": \"50277410-d2f9-4f52-94a6-fb2e9fd3f825\", \"answer\": \"A name mismatch will block your Unity booking on JIO; please ensure both documents have the same name.\", \"question\": \"What if my Aadhaar and PAN names mismatch?\"}, {\"id\": \"19f3bd81-102d-446d-91e9-eba3b4c628bf\", \"answer\": \"No, a physical copy is not needed on JIO; we use digital OTP-based verification for Unity FDs. For any assistance, you can contact JIO support.\", \"question\": \"Do I need a physical Aadhaar copy?\"}, {\"id\": \"cd8f1230-e8a0-4cc2-9d7d-5bf96d5c4409\", \"answer\": \"If verification fails for your Unity FD on JIO, ensure your mobile number is linked to your Aadhaar. For any assistance, you can contact JIO support.\", \"question\": \"What if my Aadhaar verification fails?\"}]",
+    "2026-04-07 12:56:26.425+00",
+    "2026-04-07 14:14:18.925+00"
+  ],
+  [
+    "2212667c-ff2a-4af8-a457-6f81d4c911c5",
+    "8d56676e-4f64-49aa-8cd7-e0cc24fe4694",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "mobileLogin",
+    "[{\"id\": \"5e78bfc1-70a6-4ec1-977d-0914e3f23ad1\", \"answer\": \"&lt;p>&lt;p&gt;first inter your mobile number then verify otp &lt;/p&gt;&lt;/p>\", \"screen\": \"mobileLogin\", \"issuerId\": \"0e92913b-6ab2-408c-9ee0-eb99077d9fc0\", \"question\": \"facing login issues\", \"partnerId\": \"8d56676e-4f64-49aa-8cd7-e0cc24fe4694\"}]",
+    "2026-04-07 01:13:54.887+00",
+    "2026-04-07 01:14:29.655+00"
+  ],
+  [
+    "fa387244-b028-4afc-b0a2-55f6589daf30",
+    "45c947dc-e0cb-43fb-a1c7-af40b3e96f9c",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "panCard",
+    "[{\"id\": \"4402a22b-d051-4f71-bad0-7df148944621\", \"answer\": \"PAN is mandatory for Suryoday bookings on JIO to track interest income and process TDS as per tax laws.\", \"question\": \"Why is my PAN required for this FD?\"}, {\"id\": \"8729ccc7-89d3-49d9-83fb-1b24c4065542\", \"answer\": \"No, JIO only supports FD bookings for individuals over 18 with a valid PAN for Suryoday.\", \"question\": \"Can a minor open an FD here?\"}, {\"id\": \"1362153e-d56a-40e5-ada5-be49ac36dc52\", \"answer\": \"If the name doesn't match your records on JIO, tap 'Not Me' to re-enter your details for Suryoday.\", \"question\": \"What if the name on my PAN is incorrect?\"}, {\"id\": \"c0c5f00f-7d59-48b1-ae39-03b5a959660d\", \"answer\": \"Your individual PAN is mandatory to book a Suryoday FD on JIO for tax reporting and KYC compliance. For any assistance, you can contact JIO support.\", \"question\": \"Why is my PAN required?\"}, {\"id\": \"dce3b5ad-de77-4ede-af29-d9c51d3b124f\", \"answer\": \"No, JIO only supports individual PAN holders for booking Suryoday fixed deposits at this time. For any assistance, you can contact JIO support.\", \"question\": \"Can I use a corporate PAN?\"}, {\"id\": \"9996ec70-e36d-4073-a94c-f64c8c862b40\", \"answer\": \"If the name doesn't match, you cannot proceed with the Suryoday booking on JIO. Please update your documents. For any assistance, you can contact JIO support.\", \"question\": \"What if the name on my PAN is wrong?\"}]",
+    "2025-12-30 19:49:24.795+00",
+    "2026-04-07 14:14:18.943+00"
+  ],
+  [
+    "f1141064-013a-47ee-841a-b934c42b649f",
+    "45c947dc-e0cb-43fb-a1c7-af40b3e96f9c",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "mobileLogin",
+    "[{\"id\": \"e1d0b506-385b-4def-9cca-1f7b131aca1f\", \"answer\": \"You have 3 attempts to enter the correct OTP on JIO before the session is locked for Suryoday bookings. For any assistance, you can contact JIO support.\", \"question\": \"How many OTP attempts do I get?\"}, {\"id\": \"267f2ab9-162f-4e6e-9b3c-3052eb2333f4\", \"answer\": \"SIM binding on JIO secures your device for Suryoday transactions by linking your registered number to the app. For any assistance, you can contact JIO support.\", \"question\": \"What is SIM binding?\"}, {\"id\": \"1eb398d4-7a83-4204-bb23-11cc748bb7df\", \"answer\": \"Check your network and ensure your registered mobile on JIO is active to receive SMS for Suryoday.\", \"question\": \"My OTP is not arriving, what should I do?\"}, {\"id\": \"9ba270a5-e2c4-4577-9116-731486bd266e\", \"answer\": \"On JIO, enter your registered mobile number and verify with an OTP to access Suryoday FD options. For any assistance, you can contact JIO support.\", \"question\": \"How do I log in to book a Suryoday FD?\"}]",
+    "2026-04-07 12:56:26.454+00",
+    "2026-04-07 14:14:18.955+00"
+  ],
+  [
+    "c0dce33e-ee66-41e1-aec6-bcc2376f5a04",
+    "45c947dc-e0cb-43fb-a1c7-af40b3e96f9c",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "panCard",
+    "[{\"id\": \"de8729e6-acfa-4678-94f2-891a45f2ec6f\", \"answer\": \"PAN is mandatory for Utkarsh bookings on JIO to track interest income and process TDS as per tax laws.\", \"question\": \"Why is my PAN required for this FD?\"}, {\"id\": \"ba65ea70-e831-4293-a434-7bbf33902c96\", \"answer\": \"No, JIO only supports FD bookings for individuals over 18 with a valid PAN for Utkarsh.\", \"question\": \"Can a minor open an FD here?\"}, {\"id\": \"3c53e737-6cc7-463e-a77a-4db1a7b2aef6\", \"answer\": \"If the name doesn't match your records on JIO, tap 'Not Me' to re-enter your details for Utkarsh.\", \"question\": \"What if the name on my PAN is incorrect?\"}, {\"id\": \"de771c2b-6cb1-418b-be67-6ed9a394768d\", \"answer\": \"Your individual PAN is mandatory to book a Utkarsh FD on JIO for tax reporting and KYC compliance. For any assistance, you can contact JIO support.\", \"question\": \"Why is my PAN required?\"}, {\"id\": \"7d76c5f2-171a-4c6a-b0e4-d6cbc4b7b9fc\", \"answer\": \"No, JIO only supports individual PAN holders for booking Utkarsh fixed deposits at this time. For any assistance, you can contact JIO support.\", \"question\": \"Can I use a corporate PAN?\"}, {\"id\": \"d31b01a1-e517-4d51-abeb-e479bc4a7fc9\", \"answer\": \"If the name doesn't match, you cannot proceed with the Utkarsh booking on JIO. Please update your documents. For any assistance, you can contact JIO support.\", \"question\": \"What if the name on my PAN is wrong?\"}]",
+    "2026-04-07 12:56:26.464+00",
+    "2026-04-07 14:14:18.968+00"
+  ],
+  [
+    "af840c86-151e-4a74-ad0d-0383f4aa1cf9",
+    "45c947dc-e0cb-43fb-a1c7-af40b3e96f9c",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "mobileLogin",
+    "[{\"id\": \"fe64a8df-7e33-41cd-8e23-93c0b416d67e\", \"answer\": \"You have 3 attempts to enter the correct OTP on JIO before the session is locked for Utkarsh bookings. For any assistance, you can contact JIO support.\", \"question\": \"How many OTP attempts do I get?\"}, {\"id\": \"a5c29da3-b8f8-468b-850d-806bc08c84e3\", \"answer\": \"SIM binding on JIO secures your device for Utkarsh transactions by linking your registered number to the app. For any assistance, you can contact JIO support.\", \"question\": \"What is SIM binding?\"}, {\"id\": \"1557ba98-4e14-41b4-8948-0618c4274dea\", \"answer\": \"Check your network and ensure your registered mobile on JIO is active to receive SMS for Utkarsh.\", \"question\": \"My OTP is not arriving, what should I do?\"}, {\"id\": \"c8eaf98d-17f9-4319-9f84-a5f3aa9b2614\", \"answer\": \"On JIO, enter your registered mobile number and verify with an OTP to access Utkarsh FD options. For any assistance, you can contact JIO support.\", \"question\": \"How do I log in to book a Utkarsh FD?\"}]",
+    "2026-04-07 12:56:26.477+00",
+    "2026-04-07 14:14:18.979+00"
+  ],
+  [
+    "b607f510-9d03-4ef3-b406-693dfb749f9b",
+    "b93f6272-36ff-4758-8d13-a052e7403bd1",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "mobileLogin",
+    "[{\"id\": \"4e6ca878-39b4-40b9-9bdc-9f8afa382b17\", \"answer\": \"You have 3 attempts to enter the correct OTP on Zerodha before the session is locked for Shivalik bookings via the Coin app using your KITE credentials.\", \"question\": \"How many OTP attempts do I get?\"}, {\"id\": \"3d6ce2fd-07b9-4f59-bb0b-91a46045c967\", \"answer\": \"Open the Coin app and use your KITE credentials to access Shivalik FDs on the Zerodha platform.\", \"question\": \"How do I log in as a Zerodha user?\"}, {\"id\": \"a36cfced-1cd5-455c-980b-ad837b4e4714\", \"answer\": \"Check your network and ensure your registered mobile on Zerodha is active to receive SMS for Shivalik.\", \"question\": \"My OTP is not arriving, what should I do?\"}, {\"id\": \"940f2e31-2907-44c5-818f-66b8fd45b3f5\", \"answer\": \"On Zerodha, enter your registered mobile number and verify with an OTP to access Shivalik FD options via the Coin app using your KITE credentials.\", \"question\": \"How do I log in to book a Shivalik FD?\"}, {\"id\": \"df5b2d8f-710d-4c16-8acc-2fecc5486e65\", \"answer\": \"SIM binding on Zerodha secures your device for Shivalik transactions by linking your registered number to the app via the Coin app using your KITE credentials.\", \"question\": \"What is SIM binding?\"}]",
+    "2026-04-07 12:56:26.497+00",
+    "2026-04-07 14:14:19.001+00"
+  ],
+  [
+    "b342edea-07c3-4aad-9511-bf75ff0c353f",
+    "b93f6272-36ff-4758-8d13-a052e7403bd1",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "panCard",
+    "[{\"id\": \"e3ea1f6d-406a-4a45-b125-11d07b749cf3\", \"answer\": \"PAN is mandatory for Unity bookings on Zerodha to track interest income and process TDS as per tax laws.\", \"question\": \"Why is my PAN required for this FD?\"}, {\"id\": \"c7c39d00-7899-4a5a-aa3f-b1764f8815ca\", \"answer\": \"No, Zerodha only supports FD bookings for individuals over 18 with a valid PAN for Unity.\", \"question\": \"Can a minor open an FD here?\"}, {\"id\": \"210c0299-d33a-45ab-bbd2-a9c24d1d4718\", \"answer\": \"If the name doesn't match your records on Zerodha, tap 'Not Me' to re-enter your details for Unity.\", \"question\": \"What if the name on my PAN is incorrect?\"}, {\"id\": \"7c14dc7f-d6ec-49c0-a4f2-b98ac8644059\", \"answer\": \"Your individual PAN is mandatory to book a Unity FD on Zerodha for tax reporting and KYC compliance via the Coin app using your KITE credentials.\", \"question\": \"Why is my PAN required?\"}, {\"id\": \"55d2b5e0-d7c1-4f69-8b65-fdff0eeb82da\", \"answer\": \"No, Zerodha only supports individual PAN holders for booking Unity fixed deposits at this time via the Coin app using your KITE credentials.\", \"question\": \"Can I use a corporate PAN?\"}, {\"id\": \"aa9a1b4e-5c28-4035-86f8-63fa160a38df\", \"answer\": \"If the name doesn't match, you cannot proceed with the Unity booking on Zerodha. Please update your documents via the Coin app using your KITE credentials.\", \"question\": \"What if the name on my PAN is wrong?\"}]",
+    "2026-04-07 12:56:26.509+00",
+    "2026-04-07 14:14:19.012+00"
+  ],
+  [
+    "7220e574-c6ce-45a9-b998-7de089d6906a",
+    "b93f6272-36ff-4758-8d13-a052e7403bd1",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "mobileLogin",
+    "[{\"id\": \"a988e1fe-f383-4ea8-8012-e952668de63a\", \"answer\": \"You have 3 attempts to enter the correct OTP on Zerodha before the session is locked for Unity bookings via the Coin app using your KITE credentials.\", \"question\": \"How many OTP attempts do I get?\"}, {\"id\": \"5c185588-bafb-40c2-8ccd-e3d58b901e43\", \"answer\": \"Open the Coin app and use your KITE credentials to access Unity FDs on the Zerodha platform.\", \"question\": \"How do I log in as a Zerodha user?\"}, {\"id\": \"dfedf81d-4155-424d-a841-9bb84ea4d1b3\", \"answer\": \"Check your network and ensure your registered mobile on Zerodha is active to receive SMS for Unity.\", \"question\": \"My OTP is not arriving, what should I do?\"}, {\"id\": \"3d9c2735-03ab-47b9-8500-7cad9e59b68e\", \"answer\": \"On Zerodha, enter your registered mobile number and verify with an OTP to access Unity FD options via the Coin app using your KITE credentials.\", \"question\": \"How do I log in to book a Unity FD?\"}, {\"id\": \"112508ca-3b64-47da-b13d-859bd9718e08\", \"answer\": \"SIM binding on Zerodha secures your device for Unity transactions by linking your registered number to the app via the Coin app using your KITE credentials.\", \"question\": \"What is SIM binding?\"}]",
+    "2026-04-07 12:56:26.52+00",
+    "2026-04-07 14:14:19.022+00"
+  ],
+  [
+    "1996a668-c3de-449a-87f5-cbdf947f30a6",
+    "b93f6272-36ff-4758-8d13-a052e7403bd1",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "panCard",
+    "[{\"id\": \"28fd69f9-79c8-4ad4-83b3-3122f46acdb5\", \"answer\": \"PAN is mandatory for Suryoday bookings on Zerodha to track interest income and process TDS as per tax laws.\", \"question\": \"Why is my PAN required for this FD?\"}, {\"id\": \"64d731d9-997e-4c0c-b0ef-b34a73c8f41a\", \"answer\": \"No, Zerodha only supports FD bookings for individuals over 18 with a valid PAN for Suryoday.\", \"question\": \"Can a minor open an FD here?\"}, {\"id\": \"5cd0b24b-debc-47da-8f77-b76b1852d2cf\", \"answer\": \"If the name doesn't match your records on Zerodha, tap 'Not Me' to re-enter your details for Suryoday.\", \"question\": \"What if the name on my PAN is incorrect?\"}, {\"id\": \"9d8e7309-dd32-45f6-bfdc-ac333fa73cdc\", \"answer\": \"Your individual PAN is mandatory to book a Suryoday FD on Zerodha for tax reporting and KYC compliance via the Coin app using your KITE credentials.\", \"question\": \"Why is my PAN required?\"}, {\"id\": \"82185ff1-af8e-4422-9937-5230583dca0e\", \"answer\": \"No, Zerodha only supports individual PAN holders for booking Suryoday fixed deposits at this time via the Coin app using your KITE credentials.\", \"question\": \"Can I use a corporate PAN?\"}, {\"id\": \"3b6f23ef-4968-47ec-8834-589b13f4d57e\", \"answer\": \"If the name doesn't match, you cannot proceed with the Suryoday booking on Zerodha. Please update your documents via the Coin app using your KITE credentials.\", \"question\": \"What if the name on my PAN is wrong?\"}]",
+    "2026-04-07 12:56:26.529+00",
+    "2026-04-07 14:14:19.033+00"
+  ],
+  [
+    "f2f07892-9efa-4189-8b85-9a170fda41ed",
+    "b93f6272-36ff-4758-8d13-a052e7403bd1",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "aadhaarVerificationResponse",
+    "[{\"id\": \"df31e1ea-da77-4fc1-a731-27bc0035587b\", \"answer\": \"If verification fails while booking with Suryoday, check your mobile link or contact Zerodha support for help.\", \"question\": \"What happens if Aadhaar verification fails?\"}, {\"id\": \"9d5bed20-6ed8-4506-9864-245ecc888a33\", \"answer\": \"Once verified on Zerodha, your KYC for Suryoday is valid for 15 years as per regulatory guidelines via the Coin app using your KITE credentials.\", \"question\": \"How long is my KYC valid?\"}, {\"id\": \"58b9ff75-51e8-4de7-9386-e2a7a358113e\", \"answer\": \"A name mismatch will block your Suryoday booking on Zerodha; please ensure both documents have the same name.\", \"question\": \"What if my Aadhaar and PAN names mismatch?\"}, {\"id\": \"aa844c08-2768-47ae-880c-63a74219edfc\", \"answer\": \"No, a physical copy is not needed on Zerodha; we use digital OTP-based verification for Suryoday FDs via the Coin app using your KITE credentials.\", \"question\": \"Do I need a physical Aadhaar copy?\"}, {\"id\": \"6642ad62-2031-42e1-bfa5-08e7ac7d3a36\", \"answer\": \"If verification fails for your Suryoday FD on Zerodha, ensure your mobile number is linked to your Aadhaar via the Coin app using your KITE credentials.\", \"question\": \"What if my Aadhaar verification fails?\"}]",
+    "2026-04-07 12:56:26.534+00",
+    "2026-04-07 14:14:19.038+00"
+  ],
+  [
+    "31380b02-b838-4eac-b48f-3c76a262cda1",
+    "b93f6272-36ff-4758-8d13-a052e7403bd1",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "panCard",
+    "[{\"id\": \"8bd7a112-b98b-44da-85f7-23d2029a52c6\", \"answer\": \"PAN is mandatory for Utkarsh bookings on Zerodha to track interest income and process TDS as per tax laws.\", \"question\": \"Why is my PAN required for this FD?\"}, {\"id\": \"60e3c065-1f75-4aeb-b4c4-6cd46ca49cd8\", \"answer\": \"No, Zerodha only supports FD bookings for individuals over 18 with a valid PAN for Utkarsh.\", \"question\": \"Can a minor open an FD here?\"}, {\"id\": \"cf1a359d-3874-4050-a5ec-60cd67155d40\", \"answer\": \"If the name doesn't match your records on Zerodha, tap 'Not Me' to re-enter your details for Utkarsh.\", \"question\": \"What if the name on my PAN is incorrect?\"}, {\"id\": \"aa92da9e-a731-436b-b3df-51e8ab29923e\", \"answer\": \"Your individual PAN is mandatory to book a Utkarsh FD on Zerodha for tax reporting and KYC compliance via the Coin app using your KITE credentials.\", \"question\": \"Why is my PAN required?\"}, {\"id\": \"1f3299f6-66cc-469a-bcc8-8ba9852f8e4f\", \"answer\": \"No, Zerodha only supports individual PAN holders for booking Utkarsh fixed deposits at this time via the Coin app using your KITE credentials.\", \"question\": \"Can I use a corporate PAN?\"}, {\"id\": \"e457155b-2b2c-4177-a9f3-6310dab0fd83\", \"answer\": \"If the name doesn't match, you cannot proceed with the Utkarsh booking on Zerodha. Please update your documents via the Coin app using your KITE credentials.\", \"question\": \"What if the name on my PAN is wrong?\"}]",
+    "2026-04-07 12:56:26.548+00",
+    "2026-04-07 14:14:19.054+00"
+  ],
+  [
+    "edf1dd92-e69a-41d9-b0fc-33687bf9b4ed",
+    "b93f6272-36ff-4758-8d13-a052e7403bd1",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "mobileLogin",
+    "[{\"id\": \"1cb23f1e-5e98-4225-ae30-d74c285184f2\", \"answer\": \"You have 3 attempts to enter the correct OTP on Zerodha before the session is locked for Utkarsh bookings via the Coin app using your KITE credentials.\", \"question\": \"How many OTP attempts do I get?\"}, {\"id\": \"855f50af-ba88-44cc-8f45-ef32dd069c76\", \"answer\": \"Open the Coin app and use your KITE credentials to access Utkarsh FDs on the Zerodha platform.\", \"question\": \"How do I log in as a Zerodha user?\"}, {\"id\": \"cd652355-6554-42a0-94cb-d5439d9adbd5\", \"answer\": \"Check your network and ensure your registered mobile on Zerodha is active to receive SMS for Utkarsh.\", \"question\": \"My OTP is not arriving, what should I do?\"}, {\"id\": \"abd1cee0-cbd4-4493-8cef-579cc3d6792d\", \"answer\": \"On Zerodha, enter your registered mobile number and verify with an OTP to access Utkarsh FD options via the Coin app using your KITE credentials.\", \"question\": \"How do I log in to book a Utkarsh FD?\"}, {\"id\": \"9f611372-02b6-4e22-a6dd-164cd892bf12\", \"answer\": \"SIM binding on Zerodha secures your device for Utkarsh transactions by linking your registered number to the app via the Coin app using your KITE credentials.\", \"question\": \"What is SIM binding?\"}]",
+    "2026-04-07 12:56:26.558+00",
+    "2026-04-07 14:14:19.063+00"
+  ],
+  [
+    "139ebbe9-3b22-4313-87e9-7c59f25e5951",
+    "14ec5da9-30b9-45b7-9279-471cf30d1a9f",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "panCard",
+    "[{\"id\": \"6bb3ea34-e3bb-49cd-8c29-e03d5f931f5a\", \"answer\": \"PAN is mandatory for Shivalik bookings on Mobikwik to track interest income and process TDS as per tax laws.\", \"question\": \"Why is my PAN required for this FD?\"}, {\"id\": \"5566cb00-471b-4bde-95b2-837eae6f3c6a\", \"answer\": \"No, Mobikwik only supports FD bookings for individuals over 18 with a valid PAN for Shivalik.\", \"question\": \"Can a minor open an FD here?\"}, {\"id\": \"794fa90f-76b6-48eb-ad58-6c3a0e0d6830\", \"answer\": \"If the name doesn't match your records on Mobikwik, tap 'Not Me' to re-enter your details for Shivalik.\", \"question\": \"What if the name on my PAN is incorrect?\"}, {\"id\": \"210d5e6a-cf8b-47e0-8743-f553e61f22e9\", \"answer\": \"Your individual PAN is mandatory to book a Shivalik FD on Mobikwik for tax reporting and KYC compliance directly through your Mobikwik wallet.\", \"question\": \"Why is my PAN required?\"}, {\"id\": \"3ec25f6d-55e2-438c-bd7f-6e3b7d37508e\", \"answer\": \"No, Mobikwik only supports individual PAN holders for booking Shivalik fixed deposits at this time directly through your Mobikwik wallet.\", \"question\": \"Can I use a corporate PAN?\"}, {\"id\": \"1b52b7df-2f72-4a55-9242-e684ccdad50e\", \"answer\": \"If the name doesn't match, you cannot proceed with the Shivalik booking on Mobikwik. Please update your documents directly through your Mobikwik wallet.\", \"question\": \"What if the name on my PAN is wrong?\"}]",
+    "2026-04-07 12:56:26.567+00",
+    "2026-04-07 14:14:19.074+00"
+  ],
+  [
+    "77ea9000-64f4-47a8-8021-4db249845e79",
+    "14ec5da9-30b9-45b7-9279-471cf30d1a9f",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "mobileLogin",
+    "[{\"id\": \"fa7cb8ae-c09f-489c-b75b-6c7dee5c3b0f\", \"answer\": \"You have 3 attempts to enter the correct OTP on Mobikwik before the session is locked for Shivalik bookings directly through your Mobikwik wallet.\", \"question\": \"How many OTP attempts do I get?\"}, {\"id\": \"725dc91b-56e7-4bbe-9330-12da9fba9da2\", \"answer\": \"SIM binding on Mobikwik secures your device for Shivalik transactions by linking your registered number to the app directly through your Mobikwik wallet.\", \"question\": \"What is SIM binding?\"}, {\"id\": \"4422cd07-21f4-4d5f-aa39-adcf2184c2f9\", \"answer\": \"Check your network and ensure your registered mobile on Mobikwik is active to receive SMS for Shivalik.\", \"question\": \"My OTP is not arriving, what should I do?\"}, {\"id\": \"df678f19-5368-4b97-99e4-dfc268a09626\", \"answer\": \"On Mobikwik, enter your registered mobile number and verify with an OTP to access Shivalik FD options directly through your Mobikwik wallet.\", \"question\": \"How do I log in to book a Shivalik FD?\"}]",
+    "2026-04-07 12:56:26.577+00",
+    "2026-04-07 14:14:19.085+00"
+  ],
+  [
+    "7ce5bef8-2048-40eb-a0a0-4915e5dd4c65",
+    "14ec5da9-30b9-45b7-9279-471cf30d1a9f",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "mobileLogin",
+    "[{\"id\": \"3855ff9b-9a5b-4044-a0b9-b152dfb2ca50\", \"answer\": \"You have 3 attempts to enter the correct OTP on Mobikwik before the session is locked for Unity bookings directly through your Mobikwik wallet.\", \"question\": \"How many OTP attempts do I get?\"}, {\"id\": \"35ba2959-0a76-4fe2-bc90-f48b03628797\", \"answer\": \"SIM binding on Mobikwik secures your device for Unity transactions by linking your registered number to the app directly through your Mobikwik wallet.\", \"question\": \"What is SIM binding?\"}, {\"id\": \"a6cc696e-5979-41e4-8cc8-8e2dc5eefe03\", \"answer\": \"Check your network and ensure your registered mobile on Mobikwik is active to receive SMS for Unity.\", \"question\": \"My OTP is not arriving, what should I do?\"}, {\"id\": \"193808e9-4f9e-4529-9133-3495e26afb70\", \"answer\": \"On Mobikwik, enter your registered mobile number and verify with an OTP to access Unity FD options directly through your Mobikwik wallet.\", \"question\": \"How do I log in to book a Unity FD?\"}]",
+    "2026-04-07 12:56:26.598+00",
+    "2026-04-07 14:14:19.106+00"
+  ],
+  [
+    "2efe0d17-be97-4a4f-9d13-5a17eab6436f",
+    "14ec5da9-30b9-45b7-9279-471cf30d1a9f",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "homePage",
+    "[{\"id\": \"df572302-2b33-4348-b732-e53ca8d33098\", \"answer\": \"On Mobikwik, you can invest in Suryoday with a minimum of ₹1,000 and up to ₹2 Crore.\", \"question\": \"What is the investment limit for Suryoday?\"}, {\"id\": \"4ad3732d-fc86-4629-9a47-ec6846fef0d0\", \"answer\": \"For Suryoday FDs booked via Mobikwik, interest is paid at maturity, monthly, or quarterly (for 6m+ tenures).\", \"question\": \"How is interest paid for Suryoday FDs?\"}, {\"id\": \"d5780b10-04ec-4edb-9207-43554eda19ab\", \"answer\": \"Yes, all Suryoday FDs on Mobikwik are RBI-regulated and insured by DICGC up to ₹5 Lakh per depositor.\", \"question\": \"Is my Suryoday investment safe?\"}, {\"id\": \"635bd9c4-5781-4e5d-beff-194112ce4c12\", \"answer\": \"On Mobikwik, you can invest in Suryoday with min ₹1,000 and  max ₹2 Crore directly through your Mobikwik wallet.\", \"question\": \"What is the investment limit for Suryoday FDs?\"}, {\"id\": \"8f235889-ce5d-41d7-b771-aa05f0d7dc23\", \"answer\": \"For Suryoday FDs on Mobikwik, the  payout = maturity / monthly / quarterly (for 6m+ tenures) directly through your Mobikwik wallet.\", \"question\": \"What interest payout options does Suryoday offer?\"}, {\"id\": \"4c251411-735f-4374-9a53-a3cf50023243\", \"answer\": \"Yes, Suryoday FDs on Mobikwik are RBI regulated and insured up to ₹5 Lakh by DICGC directly through your Mobikwik wallet.\", \"question\": \"Is it safe to invest in Suryoday Bank?\"}]",
+    "2026-04-07 12:56:26.603+00",
+    "2026-04-07 14:14:19.11+00"
+  ],
+  [
+    "e46b3b21-21e6-47f9-98fb-f137850cdefd",
+    "14ec5da9-30b9-45b7-9279-471cf30d1a9f",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "aadhaarVerificationResponse",
+    "[{\"id\": \"3195c407-0d58-4b9d-8134-0915b4e6a4ac\", \"answer\": \"If verification fails while booking with Suryoday, check your mobile link or contact Mobikwik support for help.\", \"question\": \"What happens if Aadhaar verification fails?\"}, {\"id\": \"d99e7b1d-4021-4632-9e04-b486d6fd0727\", \"answer\": \"Once verified on Mobikwik, your KYC for Suryoday is valid for 15 years as per regulatory guidelines directly through your Mobikwik wallet.\", \"question\": \"How long is my KYC valid?\"}, {\"id\": \"43fd7e15-6171-4fd4-8b92-98fa8d214265\", \"answer\": \"A name mismatch will block your Suryoday booking on Mobikwik; please ensure both documents have the same name.\", \"question\": \"What if my Aadhaar and PAN names mismatch?\"}, {\"id\": \"25c53d7c-0de7-4ddb-ba7a-dfb33046316b\", \"answer\": \"No, a physical copy is not needed on Mobikwik; we use digital OTP-based verification for Suryoday FDs directly through your Mobikwik wallet.\", \"question\": \"Do I need a physical Aadhaar copy?\"}, {\"id\": \"8da98a66-7405-4e28-8ead-8e8ccd5d5e5c\", \"answer\": \"If verification fails for your Suryoday FD on Mobikwik, ensure your mobile number is linked to your Aadhaar directly through your Mobikwik wallet.\", \"question\": \"What if my Aadhaar verification fails?\"}]",
+    "2026-04-07 12:56:26.613+00",
+    "2026-04-07 14:14:19.121+00"
+  ],
+  [
+    "193114d7-f663-4c8b-a374-4220226ede87",
+    "14ec5da9-30b9-45b7-9279-471cf30d1a9f",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "homePage",
+    "[{\"id\": \"3428c9fa-4034-4357-a245-367d1e5fbdf2\", \"answer\": \"On Mobikwik, you can invest in Utkarsh with a minimum of ₹1,000 and up to ₹1 Lakh per FD.\", \"question\": \"What is the investment limit for Utkarsh?\"}, {\"id\": \"e207b297-5a1f-4f13-97a8-cc1a8977fef4\", \"answer\": \"For Utkarsh FDs booked via Mobikwik, interest is paid at maturity only.\", \"question\": \"How is interest paid for Utkarsh FDs?\"}, {\"id\": \"419c85a6-68bd-4074-85c9-472bc0699e0e\", \"answer\": \"Yes, all Utkarsh FDs on Mobikwik are RBI-regulated and insured by DICGC up to ₹5 Lakh per depositor.\", \"question\": \"Is my Utkarsh investment safe?\"}, {\"id\": \"1574b1ee-df20-4af4-ba11-bd37bf6fdaf1\", \"answer\": \"On Mobikwik, you can invest in Utkarsh with min ₹1,000 and  max ₹1 Lakh per FD directly through your Mobikwik wallet.\", \"question\": \"What is the investment limit for Utkarsh FDs?\"}, {\"id\": \"d04f81ca-a052-4b89-87c3-a8c626f1f83e\", \"answer\": \"For Utkarsh FDs on Mobikwik, the  payout = at maturity only directly through your Mobikwik wallet.\", \"question\": \"What interest payout options does Utkarsh offer?\"}, {\"id\": \"3a994354-9deb-4527-8b18-0aeb7be8562e\", \"answer\": \"Yes, Utkarsh FDs on Mobikwik are RBI regulated and insured up to ₹5 Lakh by DICGC directly through your Mobikwik wallet.\", \"question\": \"Is it safe to invest in Utkarsh Bank?\"}]",
+    "2026-04-07 12:56:26.622+00",
+    "2026-04-07 14:14:19.13+00"
+  ],
+  [
+    "37c38f19-c931-457b-abad-baec799172f8",
+    "14ec5da9-30b9-45b7-9279-471cf30d1a9f",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "aadhaarVerificationResponse",
+    "[{\"id\": \"44e0cd2e-9e3a-43a1-bda1-b0b4debfeb36\", \"answer\": \"If verification fails while booking with Utkarsh, check your mobile link or contact Mobikwik support for help.\", \"question\": \"What happens if Aadhaar verification fails?\"}, {\"id\": \"964c7eb9-46db-4124-90ec-0bce78c04c83\", \"answer\": \"Once verified on Mobikwik, your KYC for Utkarsh is valid for 15 years as per regulatory guidelines directly through your Mobikwik wallet.\", \"question\": \"How long is my KYC valid?\"}, {\"id\": \"c4d72220-af8e-4f13-b734-260329ec113c\", \"answer\": \"A name mismatch will block your Utkarsh booking on Mobikwik; please ensure both documents have the same name.\", \"question\": \"What if my Aadhaar and PAN names mismatch?\"}, {\"id\": \"7b0c11ad-c400-4c18-8e4a-cab938035dc5\", \"answer\": \"No, a physical copy is not needed on Mobikwik; we use digital OTP-based verification for Utkarsh FDs directly through your Mobikwik wallet.\", \"question\": \"Do I need a physical Aadhaar copy?\"}, {\"id\": \"f08d30b8-8557-46cf-b87f-0cf5593559b5\", \"answer\": \"If verification fails for your Utkarsh FD on Mobikwik, ensure your mobile number is linked to your Aadhaar directly through your Mobikwik wallet.\", \"question\": \"What if my Aadhaar verification fails?\"}]",
+    "2026-04-07 12:56:26.634+00",
+    "2026-04-07 14:14:19.142+00"
+  ],
+  [
+    "03e9ed76-75a5-4ef6-b3a2-86d0e424a8ee",
+    "493d7e20-7c26-487e-b8c1-f8d0bfb5521d",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "panCard",
+    "[{\"id\": \"7766ae21-3363-40c7-a3fb-9e6175f71ea3\", \"answer\": \"PAN is mandatory for Shivalik bookings on GoldenPi to track interest income and process TDS as per tax laws.\", \"question\": \"Why is my PAN required for this FD?\"}, {\"id\": \"d55a4968-ed53-4483-9091-20060dc09d96\", \"answer\": \"No, GoldenPi only supports FD bookings for individuals over 18 with a valid PAN for Shivalik.\", \"question\": \"Can a minor open an FD here?\"}, {\"id\": \"b3c4338d-4326-48b7-9481-13b3139987b5\", \"answer\": \"If the name doesn't match your records on GoldenPi, tap 'Not Me' to re-enter your details for Shivalik.\", \"question\": \"What if the name on my PAN is incorrect?\"}, {\"id\": \"6ec5cbb5-7c56-4c2e-a142-f14d34ba4353\", \"answer\": \"Your individual PAN is mandatory to book a Shivalik FD on GoldenPi for tax reporting and KYC compliance using the GoldenPi investment dashboard.\", \"question\": \"Why is my PAN required?\"}, {\"id\": \"f7e29c59-301d-46bf-99db-23dd81a2180b\", \"answer\": \"No, GoldenPi only supports individual PAN holders for booking Shivalik fixed deposits at this time using the GoldenPi investment dashboard.\", \"question\": \"Can I use a corporate PAN?\"}, {\"id\": \"34729836-07bd-4d6d-82a0-cf90bf6b02e9\", \"answer\": \"If the name doesn't match, you cannot proceed with the Shivalik booking on GoldenPi. Please update your documents using the GoldenPi investment dashboard.\", \"question\": \"What if the name on my PAN is wrong?\"}]",
+    "2026-04-07 12:56:26.649+00",
+    "2026-04-07 14:14:19.158+00"
+  ],
+  [
+    "de8280bf-90a3-4cce-bd29-6b08cea388ba",
+    "493d7e20-7c26-487e-b8c1-f8d0bfb5521d",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "mobileLogin",
+    "[{\"id\": \"83967aca-65d8-450c-8644-ebd883fca51d\", \"answer\": \"You have 3 attempts to enter the correct OTP on GoldenPi before the session is locked for Shivalik bookings using the GoldenPi investment dashboard.\", \"question\": \"How many OTP attempts do I get?\"}, {\"id\": \"ee364a0f-baf1-4108-b8a5-7eae15fe281d\", \"answer\": \"SIM binding on GoldenPi secures your device for Shivalik transactions by linking your registered number to the app using the GoldenPi investment dashboard.\", \"question\": \"What is SIM binding?\"}, {\"id\": \"4248b494-a0c2-49da-a250-58c03175573c\", \"answer\": \"Check your network and ensure your registered mobile on GoldenPi is active to receive SMS for Shivalik.\", \"question\": \"My OTP is not arriving, what should I do?\"}, {\"id\": \"6115f8a3-a990-4468-8425-edd8479b33a8\", \"answer\": \"On GoldenPi, enter your registered mobile number and verify with an OTP to access Shivalik FD options using the GoldenPi investment dashboard.\", \"question\": \"How do I log in to book a Shivalik FD?\"}]",
+    "2026-04-07 12:56:26.66+00",
+    "2026-04-07 14:14:19.17+00"
+  ],
+  [
+    "3811a0d5-420e-41b0-bd17-d5f7216bf0f9",
+    "493d7e20-7c26-487e-b8c1-f8d0bfb5521d",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "homePage",
+    "[{\"id\": \"8ed5d23f-af27-4855-9477-8f22573c1d55\", \"answer\": \"On GoldenPi, you can invest in Unity with a minimum of ₹1,000 and up to ₹2 Crore.\", \"question\": \"What is the investment limit for Unity?\"}, {\"id\": \"14e58b48-6ebf-4501-a9c7-acf90398917e\", \"answer\": \"For Unity FDs booked via GoldenPi, interest is paid at maturity, monthly, or quarterly (for 6m+ tenures).\", \"question\": \"How is interest paid for Unity FDs?\"}, {\"id\": \"88b3326f-c316-4e10-9d32-888c4db9c25f\", \"answer\": \"Yes, all Unity FDs on GoldenPi are RBI-regulated and insured by DICGC up to ₹5 Lakh per depositor.\", \"question\": \"Is my Unity investment safe?\"}, {\"id\": \"8dd7009b-5fcf-4e65-b561-07a567d4ddd5\", \"answer\": \"On GoldenPi, you can invest in Unity with min ₹1,000 and  max ₹2 Crore using the GoldenPi investment dashboard.\", \"question\": \"What is the investment limit for Unity FDs?\"}, {\"id\": \"e3df5dff-49fd-4296-bf22-e550de18d310\", \"answer\": \"For Unity FDs on GoldenPi, the  payout = maturity / monthly / quarterly (for 6m+ tenures) using the GoldenPi investment dashboard.\", \"question\": \"What interest payout options does Unity offer?\"}, {\"id\": \"f7fbb093-2df4-4690-a41e-8f4a3bfbc43e\", \"answer\": \"Yes, Unity FDs on GoldenPi are RBI regulated and insured up to ₹5 Lakh by DICGC using the GoldenPi investment dashboard.\", \"question\": \"Is it safe to invest in Unity Bank?\"}]",
+    "2026-04-07 12:56:26.664+00",
+    "2026-04-07 14:14:19.175+00"
+  ],
+  [
+    "5a337172-f9ba-434d-b0ed-f4591a4a8586",
+    "493d7e20-7c26-487e-b8c1-f8d0bfb5521d",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "aadhaarVerificationResponse",
+    "[{\"id\": \"fd24a413-9f15-47da-9ed5-b4c92fb016fa\", \"answer\": \"If verification fails while booking with Unity, check your mobile link or contact GoldenPi support for help.\", \"question\": \"What happens if Aadhaar verification fails?\"}, {\"id\": \"4915b4f6-0180-450d-89e8-07eb226697cc\", \"answer\": \"Once verified on GoldenPi, your KYC for Unity is valid for 15 years as per regulatory guidelines using the GoldenPi investment dashboard.\", \"question\": \"How long is my KYC valid?\"}, {\"id\": \"944abffd-b7df-4d70-aff3-3933d6e82360\", \"answer\": \"A name mismatch will block your Unity booking on GoldenPi; please ensure both documents have the same name.\", \"question\": \"What if my Aadhaar and PAN names mismatch?\"}, {\"id\": \"c5120372-812e-4309-b154-2d53b49c7622\", \"answer\": \"No, a physical copy is not needed on GoldenPi; we use digital OTP-based verification for Unity FDs using the GoldenPi investment dashboard.\", \"question\": \"Do I need a physical Aadhaar copy?\"}, {\"id\": \"1374a85f-3257-4760-acad-6a7d45ad3832\", \"answer\": \"If verification fails for your Unity FD on GoldenPi, ensure your mobile number is linked to your Aadhaar using the GoldenPi investment dashboard.\", \"question\": \"What if my Aadhaar verification fails?\"}]",
+    "2026-04-07 12:56:26.676+00",
+    "2026-04-07 14:14:19.186+00"
+  ],
+  [
+    "9f5870ff-ce4e-470d-8de6-b7bf5afbcd80",
+    "493d7e20-7c26-487e-b8c1-f8d0bfb5521d",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "homePage",
+    "[{\"id\": \"b86b01a3-9ff6-4a23-9283-cd34ed3fd9d4\", \"answer\": \"On GoldenPi, you can invest in Suryoday with a minimum of ₹1,000 and up to ₹2 Crore.\", \"question\": \"What is the investment limit for Suryoday?\"}, {\"id\": \"de03811b-d7b9-4db9-ba93-bbc1bfde1fa2\", \"answer\": \"For Suryoday FDs booked via GoldenPi, interest is paid at maturity, monthly, or quarterly (for 6m+ tenures).\", \"question\": \"How is interest paid for Suryoday FDs?\"}, {\"id\": \"6b291c88-a8f4-465c-890f-b9f4e07935bc\", \"answer\": \"Yes, all Suryoday FDs on GoldenPi are RBI-regulated and insured by DICGC up to ₹5 Lakh per depositor.\", \"question\": \"Is my Suryoday investment safe?\"}, {\"id\": \"b07cc950-4fd6-44ad-8b93-81c2af5dbec7\", \"answer\": \"On GoldenPi, you can invest in Suryoday with min ₹1,000 and  max ₹2 Crore using the GoldenPi investment dashboard.\", \"question\": \"What is the investment limit for Suryoday FDs?\"}, {\"id\": \"ac3bcbef-8d72-48ee-a281-26e67a9ab9a6\", \"answer\": \"For Suryoday FDs on GoldenPi, the  payout = maturity / monthly / quarterly (for 6m+ tenures) using the GoldenPi investment dashboard.\", \"question\": \"What interest payout options does Suryoday offer?\"}, {\"id\": \"63436f71-c1d1-4929-9d0f-5108641cb9a7\", \"answer\": \"Yes, Suryoday FDs on GoldenPi are RBI regulated and insured up to ₹5 Lakh by DICGC using the GoldenPi investment dashboard.\", \"question\": \"Is it safe to invest in Suryoday Bank?\"}]",
+    "2026-04-07 12:56:26.685+00",
+    "2026-04-07 14:14:19.197+00"
+  ],
+  [
+    "e3a611c1-ec9c-422b-a641-075f15229682",
+    "45c947dc-e0cb-43fb-a1c7-af40b3e96f9c",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "homePage",
+    "[{\"id\": \"c7b14725-8f6b-458a-9e11-0fb6e2c9b4cf\", \"answer\": \"On JIO, you can invest in Shivalik with a minimum of ₹1,000 and up to ₹20 Lakh.\", \"question\": \"What is the investment limit for Shivalik?\"}, {\"id\": \"9274008f-c472-44d0-b191-84d4bd4d817c\", \"answer\": \"For Shivalik FDs booked via JIO, interest is paid at maturity only.\", \"question\": \"How is interest paid for Shivalik FDs?\"}, {\"id\": \"b5f4adcc-86a2-4ba8-b326-887af827c18a\", \"answer\": \"Yes, all Shivalik FDs on JIO are RBI-regulated and insured by DICGC up to ₹5 Lakh per depositor.\", \"question\": \"Is my Shivalik investment safe?\"}, {\"id\": \"a2530b5c-421f-455b-adca-c0fddfb750f4\", \"answer\": \"On JIO, you can invest in Shivalik with min ₹1,000 and  max ₹20 Lakh. For any assistance, you can contact JIO support.\", \"question\": \"What is the investment limit for Shivalik FDs?\"}, {\"id\": \"292bb17e-209f-4b56-b09a-123d80132dff\", \"answer\": \"For Shivalik FDs on JIO, the  payout = at maturity only. For any assistance, you can contact JIO support.\", \"question\": \"What interest payout options does Shivalik offer?\"}, {\"id\": \"86ed6c43-cb02-4bea-8a33-66226147524c\", \"answer\": \"Yes, Shivalik FDs on JIO are RBI regulated and insured up to ₹5 Lakh by DICGC. For any assistance, you can contact JIO support.\", \"question\": \"Is it safe to invest in Shivalik Bank?\"}]",
+    "2026-04-07 12:56:26.385+00",
+    "2026-04-07 14:14:18.881+00"
+  ],
+  [
+    "362fde03-3254-48a1-9404-f390e2cde87d",
+    "14ec5da9-30b9-45b7-9279-471cf30d1a9f",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "mobileLogin",
+    "[{\"id\": \"aa01adcc-7749-4b0b-a921-7581233a49d2\", \"answer\": \"You have 3 attempts to enter the correct OTP on Mobikwik before the session is locked for Utkarsh bookings directly through your Mobikwik wallet.\", \"question\": \"How many OTP attempts do I get?\"}, {\"id\": \"e7339322-6738-41bc-b2a9-66b046f142db\", \"answer\": \"SIM binding on Mobikwik secures your device for Utkarsh transactions by linking your registered number to the app directly through your Mobikwik wallet.\", \"question\": \"What is SIM binding?\"}, {\"id\": \"60abd6a2-7905-41d1-b49c-7435b66ebeb6\", \"answer\": \"Check your network and ensure your registered mobile on Mobikwik is active to receive SMS for Utkarsh.\", \"question\": \"My OTP is not arriving, what should I do?\"}, {\"id\": \"5db7ce9c-5c51-4595-a600-853bbce23acc\", \"answer\": \"On Mobikwik, enter your registered mobile number and verify with an OTP to access Utkarsh FD options directly through your Mobikwik wallet.\", \"question\": \"How do I log in to book a Utkarsh FD?\"}]",
+    "2026-04-07 12:56:26.639+00",
+    "2026-04-07 14:14:19.148+00"
+  ],
+  [
+    "c903f807-a593-495f-895d-1bc7c5bbbcf4",
+    "493d7e20-7c26-487e-b8c1-f8d0bfb5521d",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "mobileLogin",
+    "[{\"id\": \"949fc19c-1d96-4fb9-83cd-8802567b748a\", \"answer\": \"You have 3 attempts to enter the correct OTP on GoldenPi before the session is locked for Suryoday bookings using the GoldenPi investment dashboard.\", \"question\": \"How many OTP attempts do I get?\"}, {\"id\": \"9aad8efc-b0b0-4367-9183-f32f6f046ad7\", \"answer\": \"SIM binding on GoldenPi secures your device for Suryoday transactions by linking your registered number to the app using the GoldenPi investment dashboard.\", \"question\": \"What is SIM binding?\"}, {\"id\": \"cba05eb8-b613-47f2-9be1-d0bef5f9b115\", \"answer\": \"Check your network and ensure your registered mobile on GoldenPi is active to receive SMS for Suryoday.\", \"question\": \"My OTP is not arriving, what should I do?\"}, {\"id\": \"e3d6c482-b92e-440a-894b-0f62d137bb67\", \"answer\": \"On GoldenPi, enter your registered mobile number and verify with an OTP to access Suryoday FD options using the GoldenPi investment dashboard.\", \"question\": \"How do I log in to book a Suryoday FD?\"}]",
+    "2026-04-07 12:56:26.702+00",
+    "2026-04-07 14:14:19.212+00"
+  ],
+  [
+    "9ef1d6eb-f617-479b-a46b-f22e64859550",
+    "493d7e20-7c26-487e-b8c1-f8d0bfb5521d",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "panCard",
+    "[{\"id\": \"4e3f45e4-f77d-475b-ac70-8a3bbaebda93\", \"answer\": \"PAN is mandatory for Utkarsh bookings on GoldenPi to track interest income and process TDS as per tax laws.\", \"question\": \"Why is my PAN required for this FD?\"}, {\"id\": \"bab9c9aa-1451-4b07-b6bd-32d0425ef547\", \"answer\": \"No, GoldenPi only supports FD bookings for individuals over 18 with a valid PAN for Utkarsh.\", \"question\": \"Can a minor open an FD here?\"}, {\"id\": \"8139390d-f4cb-4dff-b2a0-61a06c91f5c2\", \"answer\": \"If the name doesn't match your records on GoldenPi, tap 'Not Me' to re-enter your details for Utkarsh.\", \"question\": \"What if the name on my PAN is incorrect?\"}, {\"id\": \"d4c48a05-80b4-4f5d-9cd3-05211b731a24\", \"answer\": \"Your individual PAN is mandatory to book a Utkarsh FD on GoldenPi for tax reporting and KYC compliance using the GoldenPi investment dashboard.\", \"question\": \"Why is my PAN required?\"}, {\"id\": \"2f1d7920-e440-4a7a-8264-0ce9506312eb\", \"answer\": \"No, GoldenPi only supports individual PAN holders for booking Utkarsh fixed deposits at this time using the GoldenPi investment dashboard.\", \"question\": \"Can I use a corporate PAN?\"}, {\"id\": \"6ea316de-9156-41f7-b5bc-ecc19eda9f76\", \"answer\": \"If the name doesn't match, you cannot proceed with the Utkarsh booking on GoldenPi. Please update your documents using the GoldenPi investment dashboard.\", \"question\": \"What if the name on my PAN is wrong?\"}]",
+    "2026-04-07 12:56:26.71+00",
+    "2026-04-07 14:14:19.222+00"
+  ],
+  [
+    "e0aa111f-e866-4790-8c92-13253d8c0f02",
+    "493d7e20-7c26-487e-b8c1-f8d0bfb5521d",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "mobileLogin",
+    "[{\"id\": \"735b6747-4f3c-45f5-9385-7356ad4943b3\", \"answer\": \"You have 3 attempts to enter the correct OTP on GoldenPi before the session is locked for Utkarsh bookings using the GoldenPi investment dashboard.\", \"question\": \"How many OTP attempts do I get?\"}, {\"id\": \"306b9998-bb5e-45bb-8e8b-511d259f969d\", \"answer\": \"SIM binding on GoldenPi secures your device for Utkarsh transactions by linking your registered number to the app using the GoldenPi investment dashboard.\", \"question\": \"What is SIM binding?\"}, {\"id\": \"9a64930c-f54b-480b-931c-cea7f987d48e\", \"answer\": \"Check your network and ensure your registered mobile on GoldenPi is active to receive SMS for Utkarsh.\", \"question\": \"My OTP is not arriving, what should I do?\"}, {\"id\": \"dcafd037-901b-48fd-870a-858f0881fc42\", \"answer\": \"On GoldenPi, enter your registered mobile number and verify with an OTP to access Utkarsh FD options using the GoldenPi investment dashboard.\", \"question\": \"How do I log in to book a Utkarsh FD?\"}]",
+    "2026-04-07 12:56:26.721+00",
+    "2026-04-07 14:14:19.234+00"
+  ],
+  [
+    "3315c45a-8b3a-4a94-aee6-6b8eac264615",
+    "45c947dc-e0cb-43fb-a1c7-af40b3e96f9c",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "panCard",
+    "[{\"id\": \"54f04e22-e055-4f58-9a63-18014fcf2d64\", \"answer\": \"PAN is mandatory for Shivalik bookings on JIO to track interest income and process TDS as per tax laws.\", \"question\": \"Why is my PAN required for this FD?\"}, {\"id\": \"b7ad190e-9220-4359-b3f2-ea447762193a\", \"answer\": \"No, JIO only supports FD bookings for individuals over 18 with a valid PAN for Shivalik.\", \"question\": \"Can a minor open an FD here?\"}, {\"id\": \"74f65137-d5c5-4ceb-a28f-59c1624baa29\", \"answer\": \"If the name doesn't match your records on JIO, tap 'Not Me' to re-enter your details for Shivalik.\", \"question\": \"What if the name on my PAN is incorrect?\"}, {\"id\": \"cb59acf6-0d02-4634-8cac-7f6b4e108214\", \"answer\": \"Your individual PAN is mandatory to book a Shivalik FD on JIO for tax reporting and KYC compliance. For any assistance, you can contact JIO support.\", \"question\": \"Why is my PAN required?\"}, {\"id\": \"eb4cf6db-3354-4763-8d69-987fda4ca150\", \"answer\": \"No, JIO only supports individual PAN holders for booking Shivalik fixed deposits at this time. For any assistance, you can contact JIO support.\", \"question\": \"Can I use a corporate PAN?\"}, {\"id\": \"0cf7be2c-a3dd-4d71-a3c5-a705b32b09b1\", \"answer\": \"If the name doesn't match, you cannot proceed with the Shivalik booking on JIO. Please update your documents. For any assistance, you can contact JIO support.\", \"question\": \"What if the name on my PAN is wrong?\"}]",
+    "2026-04-07 12:56:26.395+00",
+    "2026-04-07 14:14:18.892+00"
+  ],
+  [
+    "16aa2aa0-a6c3-410b-aa7f-c39a8f87293e",
+    "45c947dc-e0cb-43fb-a1c7-af40b3e96f9c",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "mobileLogin",
+    "[{\"id\": \"f12a29c9-27b3-415b-83da-ba7f90b37d19\", \"answer\": \"You have 3 attempts to enter the correct OTP on JIO before the session is locked for Shivalik bookings. For any assistance, you can contact JIO support.\", \"question\": \"How many OTP attempts do I get?\"}, {\"id\": \"1bed5aa4-ae60-49cf-b9a4-7402e6043c7d\", \"answer\": \"SIM binding on JIO secures your device for Shivalik transactions by linking your registered number to the app. For any assistance, you can contact JIO support.\", \"question\": \"What is SIM binding?\"}, {\"id\": \"dd30c242-14e5-4398-92bd-78b06f60665c\", \"answer\": \"Check your network and ensure your registered mobile on JIO is active to receive SMS for Shivalik.\", \"question\": \"My OTP is not arriving, what should I do?\"}, {\"id\": \"fd19d003-23cd-4c7f-9f53-5ba390c92d2a\", \"answer\": \"On JIO, enter your registered mobile number and verify with an OTP to access Shivalik FD options. For any assistance, you can contact JIO support.\", \"question\": \"How do I log in to book a Shivalik FD?\"}]",
+    "2026-04-07 12:56:26.408+00",
+    "2026-04-07 14:14:18.906+00"
+  ],
+  [
+    "fecfb114-9bb2-4a3a-aaec-2db90a9458d0",
+    "45c947dc-e0cb-43fb-a1c7-af40b3e96f9c",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "panCard",
+    "[{\"id\": \"44f8da65-a712-41a2-b700-c11119373f39\", \"answer\": \"PAN is mandatory for Unity bookings on JIO to track interest income and process TDS as per tax laws.\", \"question\": \"Why is my PAN required for this FD?\"}, {\"id\": \"5d822610-ba71-4b2c-b960-5ea1164774c9\", \"answer\": \"No, JIO only supports FD bookings for individuals over 18 with a valid PAN for Unity.\", \"question\": \"Can a minor open an FD here?\"}, {\"id\": \"8249544c-a253-4008-bbd6-2cdc8153dfe2\", \"answer\": \"If the name doesn't match your records on JIO, tap 'Not Me' to re-enter your details for Unity.\", \"question\": \"What if the name on my PAN is incorrect?\"}, {\"id\": \"b35dba11-3c5b-453e-b3e3-478b9a2223b2\", \"answer\": \"Your individual PAN is mandatory to book a Unity FD on JIO for tax reporting and KYC compliance. For any assistance, you can contact JIO support.\", \"question\": \"Why is my PAN required?\"}, {\"id\": \"f5b68495-6538-42f2-93bb-48f6b72112b7\", \"answer\": \"No, JIO only supports individual PAN holders for booking Unity fixed deposits at this time. For any assistance, you can contact JIO support.\", \"question\": \"Can I use a corporate PAN?\"}, {\"id\": \"f5bba020-89d3-4ed5-b2fc-bd07a4c44561\", \"answer\": \"If the name doesn't match, you cannot proceed with the Unity booking on JIO. Please update your documents. For any assistance, you can contact JIO support.\", \"question\": \"What if the name on my PAN is wrong?\"}]",
+    "2026-04-07 12:56:26.42+00",
+    "2026-04-07 14:14:18.919+00"
+  ],
+  [
+    "06e53607-7193-4d8d-a107-1c4ce7097b46",
+    "45c947dc-e0cb-43fb-a1c7-af40b3e96f9c",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "mobileLogin",
+    "[{\"id\": \"4a1f30fb-2d41-4330-bfcf-10faeab3ba86\", \"answer\": \"You have 3 attempts to enter the correct OTP on JIO before the session is locked for Unity bookings. For any assistance, you can contact JIO support.\", \"question\": \"How many OTP attempts do I get?\"}, {\"id\": \"31940dda-43c6-4f5f-b129-cd9d01195d1e\", \"answer\": \"SIM binding on JIO secures your device for Unity transactions by linking your registered number to the app. For any assistance, you can contact JIO support.\", \"question\": \"What is SIM binding?\"}, {\"id\": \"2df1ecbe-2004-4a60-9933-c30d5205d0b6\", \"answer\": \"Check your network and ensure your registered mobile on JIO is active to receive SMS for Unity.\", \"question\": \"My OTP is not arriving, what should I do?\"}, {\"id\": \"83096ccf-9815-4f72-8c53-793d1e3afebd\", \"answer\": \"On JIO, enter your registered mobile number and verify with an OTP to access Unity FD options. For any assistance, you can contact JIO support.\", \"question\": \"How do I log in to book a Unity FD?\"}]",
+    "2026-04-07 12:56:26.43+00",
+    "2026-04-07 14:14:18.93+00"
+  ],
+  [
+    "b4442fb7-62d7-46b5-b7e0-6e53d1bdf0c1",
+    "45c947dc-e0cb-43fb-a1c7-af40b3e96f9c",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "homePage",
+    "[{\"id\": \"0f8ce43d-401c-4b2b-aa91-da1a09cffcb7\", \"answer\": \"On JIO, you can invest in Suryoday with a minimum of ₹1,000 and up to ₹2 Crore.\", \"question\": \"What is the investment limit for Suryoday?\"}, {\"id\": \"a410b53f-d0bd-4a0e-adc2-e70e94ccd071\", \"answer\": \"For Suryoday FDs booked via JIO, interest is paid at maturity, monthly, or quarterly (for 6m+ tenures).\", \"question\": \"How is interest paid for Suryoday FDs?\"}, {\"id\": \"fd3d8f67-921a-48eb-9b5f-f723aeaddbef\", \"answer\": \"Yes, all Suryoday FDs on JIO are RBI-regulated and insured by DICGC up to ₹5 Lakh per depositor.\", \"question\": \"Is my Suryoday investment safe?\"}, {\"id\": \"9b2205dd-4ee8-4033-81f8-a5d85531aa81\", \"answer\": \"On JIO, you can invest in Suryoday with min ₹1,000 and  max ₹2 Crore. For any assistance, you can contact JIO support.\", \"question\": \"What is the investment limit for Suryoday FDs?\"}, {\"id\": \"5dea8c0c-6523-4f03-a7a8-7d67b612cf65\", \"answer\": \"For Suryoday FDs on JIO, the  payout = maturity / monthly / quarterly (for 6m+ tenures). For any assistance, you can contact JIO support.\", \"question\": \"What interest payout options does Suryoday offer?\"}, {\"id\": \"c4c5a2ba-8ceb-4816-b123-9b2786a1d95c\", \"answer\": \"Yes, Suryoday FDs on JIO are RBI regulated and insured up to ₹5 Lakh by DICGC. For any assistance, you can contact JIO support.\", \"question\": \"Is it safe to invest in Suryoday Bank?\"}]",
+    "2026-04-07 12:56:26.436+00",
+    "2026-04-07 14:14:18.939+00"
+  ],
+  [
+    "4a1f0165-295e-4d16-82f7-16070562e02e",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "professionalDetails",
+    "[{\"id\": \"10dfc13d-1ccf-4f51-a5bf-847a4d1875fc\", \"answer\": \"Banks like Shivalik SF Bank require occupation and income details for regulatory AML compliance.\", \"question\": \"Why do you need my occupation?\"}, {\"id\": \"734072ac-92e0-4052-90c9-a8538e972503\", \"answer\": \"This refers to the origin of the money you are investing in the Shivalik SF Bank FD through this app.\", \"question\": \"What is source of funds?\"}, {\"id\": \"74ddc652-925a-426e-b6e1-a0870e079ab9\", \"answer\": \"No, your professional details do not change the interest rates offered by Shivalik SF Bank.\", \"question\": \"Does this affect my interest rate?\"}]",
+    "2026-04-08 01:17:03.512+00",
+    "2026-04-08 01:17:03.512+00"
+  ],
+  [
+    "769f6fcd-361c-46a3-b9ef-8b83dc1f3d14",
+    "45c947dc-e0cb-43fb-a1c7-af40b3e96f9c",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "aadhaarVerificationResponse",
+    "[{\"id\": \"2d528e70-82e3-44dc-9781-56094db4538d\", \"answer\": \"If verification fails while booking with Suryoday, check your mobile link or contact JIO support for help.\", \"question\": \"What happens if Aadhaar verification fails?\"}, {\"id\": \"64ea44d9-dd19-47a8-988e-8d603612ac22\", \"answer\": \"Once verified on JIO, your KYC for Suryoday is valid for 15 years as per regulatory guidelines. For any assistance, you can contact JIO support.\", \"question\": \"How long is my KYC valid?\"}, {\"id\": \"dc5887fb-b64b-4a85-9cb2-9cce35a08f3f\", \"answer\": \"A name mismatch will block your Suryoday booking on JIO; please ensure both documents have the same name.\", \"question\": \"What if my Aadhaar and PAN names mismatch?\"}, {\"id\": \"14132451-8474-4fef-aa3d-822d68a3f59d\", \"answer\": \"No, a physical copy is not needed on JIO; we use digital OTP-based verification for Suryoday FDs. For any assistance, you can contact JIO support.\", \"question\": \"Do I need a physical Aadhaar copy?\"}, {\"id\": \"3883f33d-c968-428a-80e5-6ad5661dd87d\", \"answer\": \"If verification fails for your Suryoday FD on JIO, ensure your mobile number is linked to your Aadhaar. For any assistance, you can contact JIO support.\", \"question\": \"What if my Aadhaar verification fails?\"}]",
+    "2026-04-07 12:56:26.448+00",
+    "2026-04-07 14:14:18.95+00"
+  ],
+  [
+    "e1d35d60-3e40-4f29-8aca-a874960e1ba9",
+    "45c947dc-e0cb-43fb-a1c7-af40b3e96f9c",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "homePage",
+    "[{\"id\": \"59b40ac7-e10f-4c92-a31b-bcb39f5adb29\", \"answer\": \"On JIO, you can invest in Utkarsh with a minimum of ₹1,000 and up to ₹1 Lakh per FD.\", \"question\": \"What is the investment limit for Utkarsh?\"}, {\"id\": \"1c7c9074-437a-4e53-aa4b-33d6715ff2c7\", \"answer\": \"For Utkarsh FDs booked via JIO, interest is paid at maturity only.\", \"question\": \"How is interest paid for Utkarsh FDs?\"}, {\"id\": \"4021887b-9ebf-476f-bab6-3b589533275d\", \"answer\": \"Yes, all Utkarsh FDs on JIO are RBI-regulated and insured by DICGC up to ₹5 Lakh per depositor.\", \"question\": \"Is my Utkarsh investment safe?\"}, {\"id\": \"26d7a63d-9c56-4ce5-896c-d1c08a8758f5\", \"answer\": \"On JIO, you can invest in Utkarsh with min ₹1,000 and  max ₹1 Lakh per FD. For any assistance, you can contact JIO support.\", \"question\": \"What is the investment limit for Utkarsh FDs?\"}, {\"id\": \"7c8e361b-5d98-4cac-81f8-87c6033850d5\", \"answer\": \"For Utkarsh FDs on JIO, the  payout = at maturity only. For any assistance, you can contact JIO support.\", \"question\": \"What interest payout options does Utkarsh offer?\"}, {\"id\": \"e45263a5-34bc-4eb1-a86a-c8197787fcb5\", \"answer\": \"Yes, Utkarsh FDs on JIO are RBI regulated and insured up to ₹5 Lakh by DICGC. For any assistance, you can contact JIO support.\", \"question\": \"Is it safe to invest in Utkarsh Bank?\"}]",
+    "2026-04-07 12:56:26.459+00",
+    "2026-04-07 14:14:18.961+00"
+  ],
+  [
+    "f2f807aa-218f-4109-87af-1c0c86283957",
+    "45c947dc-e0cb-43fb-a1c7-af40b3e96f9c",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "aadhaarVerificationResponse",
+    "[{\"id\": \"9c358dbd-5309-4368-a16c-f0a73a4489aa\", \"answer\": \"If verification fails while booking with Utkarsh, check your mobile link or contact JIO support for help.\", \"question\": \"What happens if Aadhaar verification fails?\"}, {\"id\": \"964ddf3f-1e20-4635-9933-d2dd07c06aee\", \"answer\": \"Once verified on JIO, your KYC for Utkarsh is valid for 15 years as per regulatory guidelines. For any assistance, you can contact JIO support.\", \"question\": \"How long is my KYC valid?\"}, {\"id\": \"09d33d1a-4dd8-4d83-8f46-7d3f03c64a68\", \"answer\": \"A name mismatch will block your Utkarsh booking on JIO; please ensure both documents have the same name.\", \"question\": \"What if my Aadhaar and PAN names mismatch?\"}, {\"id\": \"2fd89395-569e-433f-ba49-b4ece5e2e208\", \"answer\": \"No, a physical copy is not needed on JIO; we use digital OTP-based verification for Utkarsh FDs. For any assistance, you can contact JIO support.\", \"question\": \"Do I need a physical Aadhaar copy?\"}, {\"id\": \"2e29d145-0be1-4e0a-8e31-1435e23ecbf7\", \"answer\": \"If verification fails for your Utkarsh FD on JIO, ensure your mobile number is linked to your Aadhaar. For any assistance, you can contact JIO support.\", \"question\": \"What if my Aadhaar verification fails?\"}]",
+    "2026-04-07 12:56:26.471+00",
+    "2026-04-07 14:14:18.973+00"
+  ],
+  [
+    "d6068c99-875c-46a4-912a-afec9956a6f1",
+    "b93f6272-36ff-4758-8d13-a052e7403bd1",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "homePage",
+    "[{\"id\": \"378373bb-935d-42a1-af40-bec5333e1640\", \"answer\": \"On Zerodha, you can invest in Shivalik with a minimum of ₹1,000 and up to ₹20 Lakh.\", \"question\": \"What is the investment limit for Shivalik?\"}, {\"id\": \"c6ef1f3d-1f6d-42f2-af01-643a63f14fb1\", \"answer\": \"For Shivalik FDs booked via Zerodha, interest is paid at maturity only.\", \"question\": \"How is interest paid for Shivalik FDs?\"}, {\"id\": \"3f173e58-67c5-48c0-bc2e-5245bcf032ac\", \"answer\": \"Yes, all Shivalik FDs on Zerodha are RBI-regulated and insured by DICGC up to ₹5 Lakh per depositor.\", \"question\": \"Is my Shivalik investment safe?\"}, {\"id\": \"b0790bd1-dfd8-4a05-98f7-32879066f0f2\", \"answer\": \"On Zerodha, you can invest in Shivalik with min ₹1,000 and  max ₹20 Lakh via the Coin app using your KITE credentials.\", \"question\": \"What is the investment limit for Shivalik FDs?\"}, {\"id\": \"a32b7136-8ef5-4dfe-9cff-a50116240192\", \"answer\": \"For Shivalik FDs on Zerodha, the  payout = at maturity only via the Coin app using your KITE credentials.\", \"question\": \"What interest payout options does Shivalik offer?\"}, {\"id\": \"9a605c20-ce0b-4073-bb0f-82501407b444\", \"answer\": \"Yes, Shivalik FDs on Zerodha are RBI regulated and insured up to ₹5 Lakh by DICGC via the Coin app using your KITE credentials.\", \"question\": \"Is it safe to invest in Shivalik Bank?\"}]",
+    "2026-04-07 12:56:26.481+00",
+    "2026-04-07 14:14:18.983+00"
+  ],
+  [
+    "f02151de-0330-4915-bcaa-6713a420e5d6",
+    "b93f6272-36ff-4758-8d13-a052e7403bd1",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "panCard",
+    "[{\"id\": \"6cf15e85-28e1-42db-ae62-3239c0f139c5\", \"answer\": \"PAN is mandatory for Shivalik bookings on Zerodha to track interest income and process TDS as per tax laws.\", \"question\": \"Why is my PAN required for this FD?\"}, {\"id\": \"163ed582-83c3-4444-a328-842519195008\", \"answer\": \"No, Zerodha only supports FD bookings for individuals over 18 with a valid PAN for Shivalik.\", \"question\": \"Can a minor open an FD here?\"}, {\"id\": \"f25363cf-399c-464a-872f-749ba1bd6863\", \"answer\": \"If the name doesn't match your records on Zerodha, tap 'Not Me' to re-enter your details for Shivalik.\", \"question\": \"What if the name on my PAN is incorrect?\"}, {\"id\": \"08e5904c-b9c4-43d8-a0f6-e1b17daf3d53\", \"answer\": \"Your individual PAN is mandatory to book a Shivalik FD on Zerodha for tax reporting and KYC compliance via the Coin app using your KITE credentials.\", \"question\": \"Why is my PAN required?\"}, {\"id\": \"9831717f-edf2-436d-9c20-59555d1fb4d4\", \"answer\": \"No, Zerodha only supports individual PAN holders for booking Shivalik fixed deposits at this time via the Coin app using your KITE credentials.\", \"question\": \"Can I use a corporate PAN?\"}, {\"id\": \"4928fc61-5a98-4aa8-afc5-0373b29336c3\", \"answer\": \"If the name doesn't match, you cannot proceed with the Shivalik booking on Zerodha. Please update your documents via the Coin app using your KITE credentials.\", \"question\": \"What if the name on my PAN is wrong?\"}]",
+    "2026-04-07 12:56:26.486+00",
+    "2026-04-07 14:14:18.988+00"
+  ],
+  [
+    "ed1a633f-43f0-40b7-b7c6-4a3566433545",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "paymentAndRefund",
+    "[{\"id\": \"81a400dc-1b73-41dd-977a-3f07a093d012\", \"answer\": \"You can use UPI or Net Banking to fund your Shivalik SF Bank investment on the Blostem Dev6 platform.\", \"question\": \"What payment methods are available?\"}, {\"id\": \"73dd4015-60e3-4887-a3bc-ffc4715a7c72\", \"answer\": \"Refunds for failed Shivalik SF Bank payments are typically processed within 5 to 7 working days.\", \"question\": \"How long do refunds take?\"}, {\"id\": \"aab22c6f-83d9-4c32-88c0-a293cb97b6f6\", \"answer\": \"No, only payments from your verified bank account via UPI or Net Banking are accepted for Shivalik SF Bank FDs.\", \"question\": \"Can I pay via credit card?\"}]",
+    "2026-04-08 01:17:03.516+00",
+    "2026-04-08 01:17:03.516+00"
+  ],
+  [
+    "69070b14-dd1c-451c-bba8-ccace92ce4e0",
+    "b93f6272-36ff-4758-8d13-a052e7403bd1",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "aadhaarVerificationResponse",
+    "[{\"id\": \"24d11cb0-31c6-407d-a900-3f233b0a7d89\", \"answer\": \"If verification fails while booking with Shivalik, check your mobile link or contact Zerodha support for help.\", \"question\": \"What happens if Aadhaar verification fails?\"}, {\"id\": \"1b47e68c-1b05-4935-b159-f2713b87bda0\", \"answer\": \"Once verified on Zerodha, your KYC for Shivalik is valid for 15 years as per regulatory guidelines via the Coin app using your KITE credentials.\", \"question\": \"How long is my KYC valid?\"}, {\"id\": \"2723b49d-3fde-4a7a-87e9-7199a0a32235\", \"answer\": \"A name mismatch will block your Shivalik booking on Zerodha; please ensure both documents have the same name.\", \"question\": \"What if my Aadhaar and PAN names mismatch?\"}, {\"id\": \"f8dd79b1-a96b-4c8b-b0d6-6fef2b27d82b\", \"answer\": \"No, a physical copy is not needed on Zerodha; we use digital OTP-based verification for Shivalik FDs via the Coin app using your KITE credentials.\", \"question\": \"Do I need a physical Aadhaar copy?\"}, {\"id\": \"8a101292-c0d0-4470-8dc3-9bd2981c65cb\", \"answer\": \"If verification fails for your Shivalik FD on Zerodha, ensure your mobile number is linked to your Aadhaar via the Coin app using your KITE credentials.\", \"question\": \"What if my Aadhaar verification fails?\"}]",
+    "2026-04-07 12:56:26.491+00",
+    "2026-04-07 14:14:18.996+00"
+  ],
+  [
+    "06fa643a-b3bf-48f7-ab21-5613cae597df",
+    "b93f6272-36ff-4758-8d13-a052e7403bd1",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "homePage",
+    "[{\"id\": \"02b06444-c6c7-4ee8-8879-02d6b51f01bd\", \"answer\": \"On Zerodha, you can invest in Unity with a minimum of ₹1,000 and up to ₹2 Crore.\", \"question\": \"What is the investment limit for Unity?\"}, {\"id\": \"aeec88c8-2b71-4e67-9565-e8621501873f\", \"answer\": \"For Unity FDs booked via Zerodha, interest is paid at maturity, monthly, or quarterly (for 6m+ tenures).\", \"question\": \"How is interest paid for Unity FDs?\"}, {\"id\": \"7d3aec31-31e0-4508-b593-1b7f3cd04990\", \"answer\": \"Yes, all Unity FDs on Zerodha are RBI-regulated and insured by DICGC up to ₹5 Lakh per depositor.\", \"question\": \"Is my Unity investment safe?\"}, {\"id\": \"ee9ced07-8258-4970-bdab-466ccd7da6b2\", \"answer\": \"On Zerodha, you can invest in Unity with min ₹1,000 and  max ₹2 Crore via the Coin app using your KITE credentials.\", \"question\": \"What is the investment limit for Unity FDs?\"}, {\"id\": \"bdecea4e-ec7a-4bbb-9c5d-4f3de248da17\", \"answer\": \"For Unity FDs on Zerodha, the  payout = maturity / monthly / quarterly (for 6m+ tenures) via the Coin app using your KITE credentials.\", \"question\": \"What interest payout options does Unity offer?\"}, {\"id\": \"8351ad6c-444e-4134-9ee5-a9059158b7a1\", \"answer\": \"Yes, Unity FDs on Zerodha are RBI regulated and insured up to ₹5 Lakh by DICGC via the Coin app using your KITE credentials.\", \"question\": \"Is it safe to invest in Unity Bank?\"}]",
+    "2026-04-07 12:56:26.503+00",
+    "2026-04-07 14:14:19.006+00"
+  ],
+  [
+    "0732b541-6848-498b-a112-c69e985785a1",
+    "b93f6272-36ff-4758-8d13-a052e7403bd1",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "aadhaarVerificationResponse",
+    "[{\"id\": \"e790e243-7717-4331-9c72-c808e36e1dad\", \"answer\": \"If verification fails while booking with Unity, check your mobile link or contact Zerodha support for help.\", \"question\": \"What happens if Aadhaar verification fails?\"}, {\"id\": \"488dc266-5fb5-4213-a659-88298e2cf7c7\", \"answer\": \"Once verified on Zerodha, your KYC for Unity is valid for 15 years as per regulatory guidelines via the Coin app using your KITE credentials.\", \"question\": \"How long is my KYC valid?\"}, {\"id\": \"cf4a6998-5b29-4a6f-a2c3-2407d999c0cb\", \"answer\": \"A name mismatch will block your Unity booking on Zerodha; please ensure both documents have the same name.\", \"question\": \"What if my Aadhaar and PAN names mismatch?\"}, {\"id\": \"76473fda-3a1d-4d12-bfa3-e6fd5d67f180\", \"answer\": \"No, a physical copy is not needed on Zerodha; we use digital OTP-based verification for Unity FDs via the Coin app using your KITE credentials.\", \"question\": \"Do I need a physical Aadhaar copy?\"}, {\"id\": \"369da4e9-db8d-412a-8ace-f0cb4b7b6f89\", \"answer\": \"If verification fails for your Unity FD on Zerodha, ensure your mobile number is linked to your Aadhaar via the Coin app using your KITE credentials.\", \"question\": \"What if my Aadhaar verification fails?\"}]",
+    "2026-04-07 12:56:26.514+00",
+    "2026-04-07 14:14:19.017+00"
+  ],
+  [
+    "4de90649-0540-4076-b3dd-f734a02abfb2",
+    "b93f6272-36ff-4758-8d13-a052e7403bd1",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "homePage",
+    "[{\"id\": \"6a863d27-2004-488a-9772-45ab07bce759\", \"answer\": \"On Zerodha, you can invest in Suryoday with a minimum of ₹1,000 and up to ₹2 Crore.\", \"question\": \"What is the investment limit for Suryoday?\"}, {\"id\": \"67d29c07-3d79-430b-847d-97249b4429f9\", \"answer\": \"For Suryoday FDs booked via Zerodha, interest is paid at maturity, monthly, or quarterly (for 6m+ tenures).\", \"question\": \"How is interest paid for Suryoday FDs?\"}, {\"id\": \"dfd93df2-0b19-4743-b39a-da82483a0cf8\", \"answer\": \"Yes, all Suryoday FDs on Zerodha are RBI-regulated and insured by DICGC up to ₹5 Lakh per depositor.\", \"question\": \"Is my Suryoday investment safe?\"}, {\"id\": \"8ec123f9-096e-4eb4-af77-68b47a1b44ba\", \"answer\": \"On Zerodha, you can invest in Suryoday with min ₹1,000 and  max ₹2 Crore via the Coin app using your KITE credentials.\", \"question\": \"What is the investment limit for Suryoday FDs?\"}, {\"id\": \"5cd94eec-f515-49f1-877f-83582125dfd6\", \"answer\": \"For Suryoday FDs on Zerodha, the  payout = maturity / monthly / quarterly (for 6m+ tenures) via the Coin app using your KITE credentials.\", \"question\": \"What interest payout options does Suryoday offer?\"}, {\"id\": \"aa3fe8e4-f525-4241-bcc9-0b7608cf936d\", \"answer\": \"Yes, Suryoday FDs on Zerodha are RBI regulated and insured up to ₹5 Lakh by DICGC via the Coin app using your KITE credentials.\", \"question\": \"Is it safe to invest in Suryoday Bank?\"}]",
+    "2026-04-07 12:56:26.525+00",
+    "2026-04-07 14:14:19.028+00"
+  ],
+  [
+    "e5e25a2f-c0d0-41f2-a7d5-b214c70ca9e3",
+    "b93f6272-36ff-4758-8d13-a052e7403bd1",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "mobileLogin",
+    "[{\"id\": \"8d6fbcdc-ff1f-4216-a619-2aa1411592ea\", \"answer\": \"You have 3 attempts to enter the correct OTP on Zerodha before the session is locked for Suryoday bookings via the Coin app using your KITE credentials.\", \"question\": \"How many OTP attempts do I get?\"}, {\"id\": \"83140dec-1970-46d9-b92c-257f149a07ad\", \"answer\": \"Open the Coin app and use your KITE credentials to access Suryoday FDs on the Zerodha platform.\", \"question\": \"How do I log in as a Zerodha user?\"}, {\"id\": \"f2ae1c53-8bf9-44d3-b667-aae739352509\", \"answer\": \"Check your network and ensure your registered mobile on Zerodha is active to receive SMS for Suryoday.\", \"question\": \"My OTP is not arriving, what should I do?\"}, {\"id\": \"dc60b38b-5d89-41fa-b784-5709a2df2160\", \"answer\": \"On Zerodha, enter your registered mobile number and verify with an OTP to access Suryoday FD options via the Coin app using your KITE credentials.\", \"question\": \"How do I log in to book a Suryoday FD?\"}, {\"id\": \"6d87503a-22a8-47e4-b98a-1a24a2446ecd\", \"answer\": \"SIM binding on Zerodha secures your device for Suryoday transactions by linking your registered number to the app via the Coin app using your KITE credentials.\", \"question\": \"What is SIM binding?\"}]",
+    "2026-04-07 12:56:26.538+00",
+    "2026-04-07 14:14:19.043+00"
+  ],
+  [
+    "401d7221-f0e7-4b1b-b539-10c87fe72f83",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "withdrawalAmount",
+    "[{\"id\": \"449b394c-3cd9-4f3b-ac76-929486533be1\", \"answer\": \"Yes, you can withdraw your Shivalik SF Bank FD early after the mandatory lock-in period, subject to a 1 percent penalty.\", \"question\": \"Is premature withdrawal allowed?\"}, {\"id\": \"20307213-6bb0-43cf-9488-85a33cbec335\", \"answer\": \"You can initiate a withdrawal for your Shivalik SF Bank FD from the portfolio section of the Blostem Dev6 platform.\", \"question\": \"How do I withdraw my money?\"}, {\"id\": \"082c50ac-82d4-43de-96f7-8628967b786e\", \"answer\": \"A standard 1 percent interest rate reduction penalty applies for early withdrawal from Shivalik SF Bank FDs.\", \"question\": \"Are there charges for withdrawal?\"}]",
+    "2026-04-08 01:17:03.521+00",
+    "2026-04-08 01:17:03.521+00"
+  ],
+  [
+    "290e5cd7-3ec4-4757-a31e-15bbae0c1449",
+    "b93f6272-36ff-4758-8d13-a052e7403bd1",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "homePage",
+    "[{\"id\": \"f14490ea-f86b-4b16-b2ac-b51fd996b4e0\", \"answer\": \"On Zerodha, you can invest in Utkarsh with a minimum of ₹1,000 and up to ₹1 Lakh per FD.\", \"question\": \"What is the investment limit for Utkarsh?\"}, {\"id\": \"0b820f67-843d-4e39-92bc-fb1352bbde3c\", \"answer\": \"For Utkarsh FDs booked via Zerodha, interest is paid at maturity only.\", \"question\": \"How is interest paid for Utkarsh FDs?\"}, {\"id\": \"708e6ca5-67fb-4388-a953-45639dd80727\", \"answer\": \"Yes, all Utkarsh FDs on Zerodha are RBI-regulated and insured by DICGC up to ₹5 Lakh per depositor.\", \"question\": \"Is my Utkarsh investment safe?\"}, {\"id\": \"ce9edfe4-9a02-4fad-ba5d-765dfb71e039\", \"answer\": \"On Zerodha, you can invest in Utkarsh with min ₹1,000 and  max ₹1 Lakh per FD via the Coin app using your KITE credentials.\", \"question\": \"What is the investment limit for Utkarsh FDs?\"}, {\"id\": \"7f1fb8b4-e759-4a65-bd4a-75ce854b4d9a\", \"answer\": \"For Utkarsh FDs on Zerodha, the  payout = at maturity only via the Coin app using your KITE credentials.\", \"question\": \"What interest payout options does Utkarsh offer?\"}, {\"id\": \"64de140e-dfa7-4930-bc0d-55d34ccccbc3\", \"answer\": \"Yes, Utkarsh FDs on Zerodha are RBI regulated and insured up to ₹5 Lakh by DICGC via the Coin app using your KITE credentials.\", \"question\": \"Is it safe to invest in Utkarsh Bank?\"}]",
+    "2026-04-07 12:56:26.543+00",
+    "2026-04-07 14:14:19.048+00"
+  ],
+  [
+    "3c3dbbf8-5359-4466-9a97-1ef6edfdbe13",
+    "b93f6272-36ff-4758-8d13-a052e7403bd1",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "aadhaarVerificationResponse",
+    "[{\"id\": \"e838fd27-ef65-4512-ae11-68a92ecb969f\", \"answer\": \"If verification fails while booking with Utkarsh, check your mobile link or contact Zerodha support for help.\", \"question\": \"What happens if Aadhaar verification fails?\"}, {\"id\": \"5542caa8-39b4-4716-ad47-5d751b5c75af\", \"answer\": \"Once verified on Zerodha, your KYC for Utkarsh is valid for 15 years as per regulatory guidelines via the Coin app using your KITE credentials.\", \"question\": \"How long is my KYC valid?\"}, {\"id\": \"e15964be-6271-4c95-a870-541b072829e5\", \"answer\": \"A name mismatch will block your Utkarsh booking on Zerodha; please ensure both documents have the same name.\", \"question\": \"What if my Aadhaar and PAN names mismatch?\"}, {\"id\": \"9010ced2-6293-4d79-aef8-28f16a178f71\", \"answer\": \"No, a physical copy is not needed on Zerodha; we use digital OTP-based verification for Utkarsh FDs via the Coin app using your KITE credentials.\", \"question\": \"Do I need a physical Aadhaar copy?\"}, {\"id\": \"84973f90-1da1-4eba-add9-73b0138bdcc7\", \"answer\": \"If verification fails for your Utkarsh FD on Zerodha, ensure your mobile number is linked to your Aadhaar via the Coin app using your KITE credentials.\", \"question\": \"What if my Aadhaar verification fails?\"}]",
+    "2026-04-07 12:56:26.554+00",
+    "2026-04-07 14:14:19.059+00"
+  ],
+  [
+    "2249d38c-8040-4341-8f01-e6e40ec15260",
+    "14ec5da9-30b9-45b7-9279-471cf30d1a9f",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "homePage",
+    "[{\"id\": \"c9aaf05b-2679-4011-af2c-08ed6abc9823\", \"answer\": \"On Mobikwik, you can invest in Shivalik with a minimum of ₹1,000 and up to ₹20 Lakh.\", \"question\": \"What is the investment limit for Shivalik?\"}, {\"id\": \"6a07c71c-c5a8-49d9-9cbb-1d9fede79f22\", \"answer\": \"For Shivalik FDs booked via Mobikwik, interest is paid at maturity only.\", \"question\": \"How is interest paid for Shivalik FDs?\"}, {\"id\": \"f44ecba1-db6f-443b-9b8e-ecce779b5888\", \"answer\": \"Yes, all Shivalik FDs on Mobikwik are RBI-regulated and insured by DICGC up to ₹5 Lakh per depositor.\", \"question\": \"Is my Shivalik investment safe?\"}, {\"id\": \"275322b1-b730-4196-ba0b-781eaedf78b1\", \"answer\": \"On Mobikwik, you can invest in Shivalik with min ₹1,000 and  max ₹20 Lakh directly through your Mobikwik wallet.\", \"question\": \"What is the investment limit for Shivalik FDs?\"}, {\"id\": \"7e0cc6f0-81d9-4762-aa83-d0714122701d\", \"answer\": \"For Shivalik FDs on Mobikwik, the  payout = at maturity only directly through your Mobikwik wallet.\", \"question\": \"What interest payout options does Shivalik offer?\"}, {\"id\": \"ef53d2a6-f533-479a-9b97-780683cacb63\", \"answer\": \"Yes, Shivalik FDs on Mobikwik are RBI regulated and insured up to ₹5 Lakh by DICGC directly through your Mobikwik wallet.\", \"question\": \"Is it safe to invest in Shivalik Bank?\"}]",
+    "2026-04-07 12:56:26.563+00",
+    "2026-04-07 14:14:19.069+00"
+  ],
+  [
+    "904ec9e8-3e3c-448e-a8e4-7e183a6acc88",
+    "14ec5da9-30b9-45b7-9279-471cf30d1a9f",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "aadhaarVerificationResponse",
+    "[{\"id\": \"08af38f6-fef8-40a1-b886-19e830890bec\", \"answer\": \"If verification fails while booking with Shivalik, check your mobile link or contact Mobikwik support for help.\", \"question\": \"What happens if Aadhaar verification fails?\"}, {\"id\": \"5075482e-df32-48b4-b9e8-5a53594698fe\", \"answer\": \"Once verified on Mobikwik, your KYC for Shivalik is valid for 15 years as per regulatory guidelines directly through your Mobikwik wallet.\", \"question\": \"How long is my KYC valid?\"}, {\"id\": \"a2856a46-4d80-4e3b-a5eb-3b3d1ea2fe1f\", \"answer\": \"A name mismatch will block your Shivalik booking on Mobikwik; please ensure both documents have the same name.\", \"question\": \"What if my Aadhaar and PAN names mismatch?\"}, {\"id\": \"a38a45aa-985b-49d5-ba10-c92ad8496682\", \"answer\": \"No, a physical copy is not needed on Mobikwik; we use digital OTP-based verification for Shivalik FDs directly through your Mobikwik wallet.\", \"question\": \"Do I need a physical Aadhaar copy?\"}, {\"id\": \"57620600-3521-424a-aba6-ff0f3fa915e2\", \"answer\": \"If verification fails for your Shivalik FD on Mobikwik, ensure your mobile number is linked to your Aadhaar directly through your Mobikwik wallet.\", \"question\": \"What if my Aadhaar verification fails?\"}]",
+    "2026-04-07 12:56:26.573+00",
+    "2026-04-07 14:14:19.08+00"
+  ],
+  [
+    "8da79d14-e571-4d05-95b1-ae54a96696d9",
+    "14ec5da9-30b9-45b7-9279-471cf30d1a9f",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "homePage",
+    "[{\"id\": \"91380f8e-53b7-442a-822b-c44f342e5f3b\", \"answer\": \"On Mobikwik, you can invest in Unity with a minimum of ₹1,000 and up to ₹2 Crore.\", \"question\": \"What is the investment limit for Unity?\"}, {\"id\": \"a822458a-2531-44d6-ba80-4adbebc6ea5d\", \"answer\": \"For Unity FDs booked via Mobikwik, interest is paid at maturity, monthly, or quarterly (for 6m+ tenures).\", \"question\": \"How is interest paid for Unity FDs?\"}, {\"id\": \"610a6ccf-10e6-4768-8eb1-b5eea27e0e17\", \"answer\": \"Yes, all Unity FDs on Mobikwik are RBI-regulated and insured by DICGC up to ₹5 Lakh per depositor.\", \"question\": \"Is my Unity investment safe?\"}, {\"id\": \"7aadfcfe-39fd-4a16-a57d-a41925d662ee\", \"answer\": \"On Mobikwik, you can invest in Unity with min ₹1,000 and  max ₹2 Crore directly through your Mobikwik wallet.\", \"question\": \"What is the investment limit for Unity FDs?\"}, {\"id\": \"6b3618f9-1998-472b-9c12-9af53e5ad27b\", \"answer\": \"For Unity FDs on Mobikwik, the  payout = maturity / monthly / quarterly (for 6m+ tenures) directly through your Mobikwik wallet.\", \"question\": \"What interest payout options does Unity offer?\"}, {\"id\": \"22607b9b-98c3-4bc1-af9e-75a825176f46\", \"answer\": \"Yes, Unity FDs on Mobikwik are RBI regulated and insured up to ₹5 Lakh by DICGC directly through your Mobikwik wallet.\", \"question\": \"Is it safe to invest in Unity Bank?\"}]",
+    "2026-04-07 12:56:26.582+00",
+    "2026-04-07 14:14:19.09+00"
+  ],
+  [
+    "8213bb71-0e99-419a-af21-3e8ebe1b7b61",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "aadhaarVerificationResponse",
+    "[{\"id\": \"e8d9df01-b66e-4668-a813-2afd068e693c\", \"answer\": \"Aadhaar verification for Shivalik SF Bank might fail if your mobile number is not linked or there is a name mismatch.\", \"question\": \"Why did my Aadhaar fail?\"}, {\"id\": \"71c2e38c-ebc5-42ca-8c16-de7cd33b1819\", \"answer\": \"Yes, your Aadhaar details are encrypted and shared only with Shivalik SF Bank for KYC purposes.\", \"question\": \"Is my Aadhaar data safe?\"}, {\"id\": \"b90781c1-bec6-41f1-bb19-4002260c9c35\", \"answer\": \"Once completed on the Blostem Dev6 platform, your Shivalik SF Bank KYC is typically valid for several years.\", \"question\": \"How long is my KYC valid?\"}]",
+    "2026-04-08 01:17:03.525+00",
+    "2026-04-08 01:17:03.525+00"
+  ],
+  [
+    "7e83723e-8007-4b82-a55c-f1f18335c0c4",
+    "14ec5da9-30b9-45b7-9279-471cf30d1a9f",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "panCard",
+    "[{\"id\": \"2cff9b27-6077-4487-93ee-380684dd53fa\", \"answer\": \"PAN is mandatory for Unity bookings on Mobikwik to track interest income and process TDS as per tax laws.\", \"question\": \"Why is my PAN required for this FD?\"}, {\"id\": \"43e19a14-4788-432a-957d-5955bcafaba8\", \"answer\": \"No, Mobikwik only supports FD bookings for individuals over 18 with a valid PAN for Unity.\", \"question\": \"Can a minor open an FD here?\"}, {\"id\": \"0595c4a0-4c4d-4ac7-8905-8cbfb2026bb6\", \"answer\": \"If the name doesn't match your records on Mobikwik, tap 'Not Me' to re-enter your details for Unity.\", \"question\": \"What if the name on my PAN is incorrect?\"}, {\"id\": \"033757a6-4700-49e8-bc0a-2cb47d72e7b8\", \"answer\": \"Your individual PAN is mandatory to book a Unity FD on Mobikwik for tax reporting and KYC compliance directly through your Mobikwik wallet.\", \"question\": \"Why is my PAN required?\"}, {\"id\": \"04acad23-648b-4111-bb77-b5c76f722a35\", \"answer\": \"No, Mobikwik only supports individual PAN holders for booking Unity fixed deposits at this time directly through your Mobikwik wallet.\", \"question\": \"Can I use a corporate PAN?\"}, {\"id\": \"cd93e943-10bf-4dfd-8c7b-4c33559f7e93\", \"answer\": \"If the name doesn't match, you cannot proceed with the Unity booking on Mobikwik. Please update your documents directly through your Mobikwik wallet.\", \"question\": \"What if the name on my PAN is wrong?\"}]",
+    "2026-04-07 12:56:26.587+00",
+    "2026-04-07 14:14:19.095+00"
+  ],
+  [
+    "6bef5b39-1fa8-4fbf-abe1-177e7b82a9fb",
+    "14ec5da9-30b9-45b7-9279-471cf30d1a9f",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "aadhaarVerificationResponse",
+    "[{\"id\": \"0aa23f0a-76dd-47e8-aea8-c94cad61e446\", \"answer\": \"If verification fails while booking with Unity, check your mobile link or contact Mobikwik support for help.\", \"question\": \"What happens if Aadhaar verification fails?\"}, {\"id\": \"bb19725a-a356-4b00-ade2-1545204c3f11\", \"answer\": \"Once verified on Mobikwik, your KYC for Unity is valid for 15 years as per regulatory guidelines directly through your Mobikwik wallet.\", \"question\": \"How long is my KYC valid?\"}, {\"id\": \"f9c28dc2-b279-4db8-b51b-3909f086f275\", \"answer\": \"A name mismatch will block your Unity booking on Mobikwik; please ensure both documents have the same name.\", \"question\": \"What if my Aadhaar and PAN names mismatch?\"}, {\"id\": \"bfec383a-8280-4cd4-a8a3-e371fb54acf8\", \"answer\": \"No, a physical copy is not needed on Mobikwik; we use digital OTP-based verification for Unity FDs directly through your Mobikwik wallet.\", \"question\": \"Do I need a physical Aadhaar copy?\"}, {\"id\": \"6da1c3b3-ff51-4070-a87d-2922a61cd67f\", \"answer\": \"If verification fails for your Unity FD on Mobikwik, ensure your mobile number is linked to your Aadhaar directly through your Mobikwik wallet.\", \"question\": \"What if my Aadhaar verification fails?\"}]",
+    "2026-04-07 12:56:26.593+00",
+    "2026-04-07 14:14:19.1+00"
+  ],
+  [
+    "362a868e-99bc-4b50-8f51-eec15a6caf53",
+    "14ec5da9-30b9-45b7-9279-471cf30d1a9f",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "panCard",
+    "[{\"id\": \"76d4e5ac-fffc-481a-b2d0-2fb04d9e1610\", \"answer\": \"PAN is mandatory for Suryoday bookings on Mobikwik to track interest income and process TDS as per tax laws.\", \"question\": \"Why is my PAN required for this FD?\"}, {\"id\": \"d45ace68-7b4e-4bad-892f-3f84251d3cbc\", \"answer\": \"No, Mobikwik only supports FD bookings for individuals over 18 with a valid PAN for Suryoday.\", \"question\": \"Can a minor open an FD here?\"}, {\"id\": \"772b1573-80d7-4bcd-94b3-337a82742bfc\", \"answer\": \"If the name doesn't match your records on Mobikwik, tap 'Not Me' to re-enter your details for Suryoday.\", \"question\": \"What if the name on my PAN is incorrect?\"}, {\"id\": \"92efb85e-f7fc-4ec5-bc32-97ad05c30ff9\", \"answer\": \"Your individual PAN is mandatory to book a Suryoday FD on Mobikwik for tax reporting and KYC compliance directly through your Mobikwik wallet.\", \"question\": \"Why is my PAN required?\"}, {\"id\": \"6120fa31-7a17-4503-a57e-4beb78fa23d9\", \"answer\": \"No, Mobikwik only supports individual PAN holders for booking Suryoday fixed deposits at this time directly through your Mobikwik wallet.\", \"question\": \"Can I use a corporate PAN?\"}, {\"id\": \"2972a8dc-7940-45b2-9154-665aa33eaefa\", \"answer\": \"If the name doesn't match, you cannot proceed with the Suryoday booking on Mobikwik. Please update your documents directly through your Mobikwik wallet.\", \"question\": \"What if the name on my PAN is wrong?\"}]",
+    "2026-04-07 12:56:26.608+00",
+    "2026-04-07 14:14:19.116+00"
+  ],
+  [
+    "9b98e276-36f5-4129-bca8-ca2b8478c5ca",
+    "14ec5da9-30b9-45b7-9279-471cf30d1a9f",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "mobileLogin",
+    "[{\"id\": \"13d6f2dc-c18e-430c-9896-b997825ddd7d\", \"answer\": \"You have 3 attempts to enter the correct OTP on Mobikwik before the session is locked for Suryoday bookings directly through your Mobikwik wallet.\", \"question\": \"How many OTP attempts do I get?\"}, {\"id\": \"f705ffe1-4ea1-457b-b555-6aa0408bb501\", \"answer\": \"SIM binding on Mobikwik secures your device for Suryoday transactions by linking your registered number to the app directly through your Mobikwik wallet.\", \"question\": \"What is SIM binding?\"}, {\"id\": \"6913cb7a-37f9-4f6e-af32-edd290f05f0e\", \"answer\": \"Check your network and ensure your registered mobile on Mobikwik is active to receive SMS for Suryoday.\", \"question\": \"My OTP is not arriving, what should I do?\"}, {\"id\": \"c6f1d9bf-3325-4ec9-bc40-26995e363415\", \"answer\": \"On Mobikwik, enter your registered mobile number and verify with an OTP to access Suryoday FD options directly through your Mobikwik wallet.\", \"question\": \"How do I log in to book a Suryoday FD?\"}]",
+    "2026-04-07 12:56:26.618+00",
+    "2026-04-07 14:14:19.125+00"
+  ],
+  [
+    "be24dc08-5d6e-4d13-b384-ee8d50af8b91",
+    "14ec5da9-30b9-45b7-9279-471cf30d1a9f",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "panCard",
+    "[{\"id\": \"fe42b860-4ab3-48b4-ac7f-350283321678\", \"answer\": \"PAN is mandatory for Utkarsh bookings on Mobikwik to track interest income and process TDS as per tax laws.\", \"question\": \"Why is my PAN required for this FD?\"}, {\"id\": \"87df1e2f-35ab-4b6e-ad4c-1729293d5b83\", \"answer\": \"No, Mobikwik only supports FD bookings for individuals over 18 with a valid PAN for Utkarsh.\", \"question\": \"Can a minor open an FD here?\"}, {\"id\": \"f8d2bbef-9da9-44da-bd8c-6294712c0f1e\", \"answer\": \"If the name doesn't match your records on Mobikwik, tap 'Not Me' to re-enter your details for Utkarsh.\", \"question\": \"What if the name on my PAN is incorrect?\"}, {\"id\": \"04c776c4-326e-4161-9a54-daaf83f345df\", \"answer\": \"Your individual PAN is mandatory to book a Utkarsh FD on Mobikwik for tax reporting and KYC compliance directly through your Mobikwik wallet.\", \"question\": \"Why is my PAN required?\"}, {\"id\": \"12759a5b-7be7-44e2-86a2-7836da0abfce\", \"answer\": \"No, Mobikwik only supports individual PAN holders for booking Utkarsh fixed deposits at this time directly through your Mobikwik wallet.\", \"question\": \"Can I use a corporate PAN?\"}, {\"id\": \"23c88d41-ca9f-4d61-8287-f5d0a6b9d74d\", \"answer\": \"If the name doesn't match, you cannot proceed with the Utkarsh booking on Mobikwik. Please update your documents directly through your Mobikwik wallet.\", \"question\": \"What if the name on my PAN is wrong?\"}]",
+    "2026-04-07 12:56:26.627+00",
+    "2026-04-07 14:14:19.135+00"
+  ],
+  [
+    "bcb4fe37-ba51-4ec3-8bfa-ac3a8d85390f",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "videoKyc",
+    "[{\"id\": \"1f0b8503-46c4-4f1c-950f-ea2c01cc1874\", \"answer\": \"Video KYC agents for Shivalik SF Bank are available between 8 AM to 11 PM daily.\", \"question\": \"When can I do Video KYC?\"}, {\"id\": \"1f42cd1b-654e-4820-a06c-52191e5523be\", \"answer\": \"Keep your original PAN card and Aadhaar ready for the Shivalik SF Bank Video KYC call on this app.\", \"question\": \"What documents are needed?\"}, {\"id\": \"aa6eca5e-e87c-4abd-84cb-61dd0822a69a\", \"answer\": \"Yes, you can re-initiate the Video KYC process for Shivalik SF Bank from the app if your first attempt fails.\", \"question\": \"Can I retry VKYC if it fails?\"}]",
+    "2026-04-08 01:17:03.53+00",
+    "2026-04-08 01:17:03.53+00"
+  ],
+  [
+    "5f6a40b6-6fa4-4d53-ba11-69d6987d74ee",
+    "493d7e20-7c26-487e-b8c1-f8d0bfb5521d",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "homePage",
+    "[{\"id\": \"7ed800b9-7a90-4c49-97a9-6d2dddc39afe\", \"answer\": \"On GoldenPi, you can invest in Shivalik with a minimum of ₹1,000 and up to ₹20 Lakh.\", \"question\": \"What is the investment limit for Shivalik?\"}, {\"id\": \"7a69ec60-08ce-421f-954a-491f4dfaaf7f\", \"answer\": \"For Shivalik FDs booked via GoldenPi, interest is paid at maturity only.\", \"question\": \"How is interest paid for Shivalik FDs?\"}, {\"id\": \"d263c9d8-631a-4d46-9773-39cba811361a\", \"answer\": \"Yes, all Shivalik FDs on GoldenPi are RBI-regulated and insured by DICGC up to ₹5 Lakh per depositor.\", \"question\": \"Is my Shivalik investment safe?\"}, {\"id\": \"23751317-a82d-4cc9-826d-996c3473c095\", \"answer\": \"On GoldenPi, you can invest in Shivalik with min ₹1,000 and  max ₹20 Lakh using the GoldenPi investment dashboard.\", \"question\": \"What is the investment limit for Shivalik FDs?\"}, {\"id\": \"72ba9717-1e75-4720-8324-11001c6269f4\", \"answer\": \"For Shivalik FDs on GoldenPi, the  payout = at maturity only using the GoldenPi investment dashboard.\", \"question\": \"What interest payout options does Shivalik offer?\"}, {\"id\": \"2409995c-a01d-4272-9f03-11225432be56\", \"answer\": \"Yes, Shivalik FDs on GoldenPi are RBI regulated and insured up to ₹5 Lakh by DICGC using the GoldenPi investment dashboard.\", \"question\": \"Is it safe to invest in Shivalik Bank?\"}]",
+    "2026-04-07 12:56:26.645+00",
+    "2026-04-07 14:14:19.154+00"
+  ],
+  [
+    "ea803519-91ea-4521-8284-e59eab5a3dc9",
+    "493d7e20-7c26-487e-b8c1-f8d0bfb5521d",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "aadhaarVerificationResponse",
+    "[{\"id\": \"c5e8de9e-0e49-41f2-87cf-a9a95c73ab8e\", \"answer\": \"If verification fails while booking with Shivalik, check your mobile link or contact GoldenPi support for help.\", \"question\": \"What happens if Aadhaar verification fails?\"}, {\"id\": \"9379b42f-9658-4dc0-bccd-95d35ab71440\", \"answer\": \"Once verified on GoldenPi, your KYC for Shivalik is valid for 15 years as per regulatory guidelines using the GoldenPi investment dashboard.\", \"question\": \"How long is my KYC valid?\"}, {\"id\": \"c0a3bc47-b882-4538-a5cf-23413d5d4411\", \"answer\": \"A name mismatch will block your Shivalik booking on GoldenPi; please ensure both documents have the same name.\", \"question\": \"What if my Aadhaar and PAN names mismatch?\"}, {\"id\": \"3c49d80f-0978-444a-a46e-260dfdd46330\", \"answer\": \"No, a physical copy is not needed on GoldenPi; we use digital OTP-based verification for Shivalik FDs using the GoldenPi investment dashboard.\", \"question\": \"Do I need a physical Aadhaar copy?\"}, {\"id\": \"2a024ca1-9e91-4112-8919-728f2ef763d0\", \"answer\": \"If verification fails for your Shivalik FD on GoldenPi, ensure your mobile number is linked to your Aadhaar using the GoldenPi investment dashboard.\", \"question\": \"What if my Aadhaar verification fails?\"}]",
+    "2026-04-07 12:56:26.655+00",
+    "2026-04-07 14:14:19.163+00"
+  ],
+  [
+    "5c237c66-eb39-423e-82ae-d1a969ec9a4e",
+    "493d7e20-7c26-487e-b8c1-f8d0bfb5521d",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "panCard",
+    "[{\"id\": \"2a0d466f-dc51-4538-a9ee-6011f24d98fb\", \"answer\": \"PAN is mandatory for Unity bookings on GoldenPi to track interest income and process TDS as per tax laws.\", \"question\": \"Why is my PAN required for this FD?\"}, {\"id\": \"fa53d0b2-8c3e-4ddb-874b-b6420e7bb357\", \"answer\": \"No, GoldenPi only supports FD bookings for individuals over 18 with a valid PAN for Unity.\", \"question\": \"Can a minor open an FD here?\"}, {\"id\": \"51d33062-2d60-4f1c-9ab5-3f888730a94c\", \"answer\": \"If the name doesn't match your records on GoldenPi, tap 'Not Me' to re-enter your details for Unity.\", \"question\": \"What if the name on my PAN is incorrect?\"}, {\"id\": \"634512d4-fa10-4972-b6d6-d8b2e9fcd552\", \"answer\": \"Your individual PAN is mandatory to book a Unity FD on GoldenPi for tax reporting and KYC compliance using the GoldenPi investment dashboard.\", \"question\": \"Why is my PAN required?\"}, {\"id\": \"d7f66706-cb61-45ec-981a-5cf67479de41\", \"answer\": \"No, GoldenPi only supports individual PAN holders for booking Unity fixed deposits at this time using the GoldenPi investment dashboard.\", \"question\": \"Can I use a corporate PAN?\"}, {\"id\": \"3094b52e-c849-4736-a753-0873350d1baf\", \"answer\": \"If the name doesn't match, you cannot proceed with the Unity booking on GoldenPi. Please update your documents using the GoldenPi investment dashboard.\", \"question\": \"What if the name on my PAN is wrong?\"}]",
+    "2026-04-07 12:56:26.67+00",
+    "2026-04-07 14:14:19.181+00"
+  ],
+  [
+    "a166303d-e745-415b-840d-e2328a511888",
+    "493d7e20-7c26-487e-b8c1-f8d0bfb5521d",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "mobileLogin",
+    "[{\"id\": \"1e6b9852-524b-4885-8fd4-18208ce84f53\", \"answer\": \"You have 3 attempts to enter the correct OTP on GoldenPi before the session is locked for Unity bookings using the GoldenPi investment dashboard.\", \"question\": \"How many OTP attempts do I get?\"}, {\"id\": \"edfa9c7f-9835-4429-a79e-15f6ef5d7412\", \"answer\": \"SIM binding on GoldenPi secures your device for Unity transactions by linking your registered number to the app using the GoldenPi investment dashboard.\", \"question\": \"What is SIM binding?\"}, {\"id\": \"ad8c6a05-3c6e-46c4-b77f-e3339bc722f2\", \"answer\": \"Check your network and ensure your registered mobile on GoldenPi is active to receive SMS for Unity.\", \"question\": \"My OTP is not arriving, what should I do?\"}, {\"id\": \"2a1f40a8-79d9-4a79-81d9-120159ec6856\", \"answer\": \"On GoldenPi, enter your registered mobile number and verify with an OTP to access Unity FD options using the GoldenPi investment dashboard.\", \"question\": \"How do I log in to book a Unity FD?\"}]",
+    "2026-04-07 12:56:26.681+00",
+    "2026-04-07 14:14:19.19+00"
+  ],
+  [
+    "7d8871ba-4d36-4963-95d2-b77c3ec95716",
+    "493d7e20-7c26-487e-b8c1-f8d0bfb5521d",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "panCard",
+    "[{\"id\": \"3fd66223-a264-46ff-8074-0739a83fe3be\", \"answer\": \"PAN is mandatory for Suryoday bookings on GoldenPi to track interest income and process TDS as per tax laws.\", \"question\": \"Why is my PAN required for this FD?\"}, {\"id\": \"8858b9d2-a93d-44ff-9a22-e801a3c51326\", \"answer\": \"No, GoldenPi only supports FD bookings for individuals over 18 with a valid PAN for Suryoday.\", \"question\": \"Can a minor open an FD here?\"}, {\"id\": \"e7642fe1-0490-4b07-8774-20275a57cd68\", \"answer\": \"If the name doesn't match your records on GoldenPi, tap 'Not Me' to re-enter your details for Suryoday.\", \"question\": \"What if the name on my PAN is incorrect?\"}, {\"id\": \"90546ffa-e83f-4a06-b786-89e69409fbce\", \"answer\": \"Your individual PAN is mandatory to book a Suryoday FD on GoldenPi for tax reporting and KYC compliance using the GoldenPi investment dashboard.\", \"question\": \"Why is my PAN required?\"}, {\"id\": \"c5b4468f-5caf-4fd3-b965-2bd186bf0d6a\", \"answer\": \"No, GoldenPi only supports individual PAN holders for booking Suryoday fixed deposits at this time using the GoldenPi investment dashboard.\", \"question\": \"Can I use a corporate PAN?\"}, {\"id\": \"f07f5164-102a-4735-b1d4-62ea94199b9b\", \"answer\": \"If the name doesn't match, you cannot proceed with the Suryoday booking on GoldenPi. Please update your documents using the GoldenPi investment dashboard.\", \"question\": \"What if the name on my PAN is wrong?\"}]",
+    "2026-04-07 12:56:26.691+00",
+    "2026-04-07 14:14:19.202+00"
+  ],
+  [
+    "62c7d2ea-8967-49ed-b250-4f4059c2dd15",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "fdSummary",
+    "[{\"id\": \"c8a27010-a0b6-49d9-ae7e-c55022282e46\", \"answer\": \"This screen shows a final review of your Shivalik SF Bank FD details before you proceed to payment.\", \"question\": \"What is the summary screen?\"}, {\"id\": \"f050c945-930f-4e5a-b8b3-1476d6208c25\", \"answer\": \"You can go back and edit your Shivalik SF Bank nominee or amount before confirming the summary on this app.\", \"question\": \"Can I edit details here?\"}, {\"id\": \"7c407dcd-6ab7-4023-9ac7-2e2be2a08e1a\", \"answer\": \"No, the FD for Shivalik SF Bank is only confirmed once the payment and KYC are successfully completed.\", \"question\": \"Does this confirm my FD?\"}]",
+    "2026-04-08 01:17:03.537+00",
+    "2026-04-08 01:17:03.537+00"
+  ],
+  [
+    "d5ac3513-b6ac-4e7b-b9a8-694eb9e5e163",
+    "493d7e20-7c26-487e-b8c1-f8d0bfb5521d",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "aadhaarVerificationResponse",
+    "[{\"id\": \"d32c3ab8-dfef-4910-9764-5c8bb39c062f\", \"answer\": \"If verification fails while booking with Suryoday, check your mobile link or contact GoldenPi support for help.\", \"question\": \"What happens if Aadhaar verification fails?\"}, {\"id\": \"6ccc1741-c5ef-4f92-aa7c-723d3ea5b619\", \"answer\": \"Once verified on GoldenPi, your KYC for Suryoday is valid for 15 years as per regulatory guidelines using the GoldenPi investment dashboard.\", \"question\": \"How long is my KYC valid?\"}, {\"id\": \"72410525-cca8-4bf0-b879-0b2b800d0bd0\", \"answer\": \"A name mismatch will block your Suryoday booking on GoldenPi; please ensure both documents have the same name.\", \"question\": \"What if my Aadhaar and PAN names mismatch?\"}, {\"id\": \"9d6432fe-b12a-4af1-bff5-f9a14183b232\", \"answer\": \"No, a physical copy is not needed on GoldenPi; we use digital OTP-based verification for Suryoday FDs using the GoldenPi investment dashboard.\", \"question\": \"Do I need a physical Aadhaar copy?\"}, {\"id\": \"e525b8f2-e6a8-4eee-8d43-a98cd54a095f\", \"answer\": \"If verification fails for your Suryoday FD on GoldenPi, ensure your mobile number is linked to your Aadhaar using the GoldenPi investment dashboard.\", \"question\": \"What if my Aadhaar verification fails?\"}]",
+    "2026-04-07 12:56:26.697+00",
+    "2026-04-07 14:14:19.206+00"
+  ],
+  [
+    "e075c7e4-d7c2-4f9c-980b-22257906103e",
+    "493d7e20-7c26-487e-b8c1-f8d0bfb5521d",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "homePage",
+    "[{\"id\": \"c9ee145e-60db-474d-ac6d-335796b56fe9\", \"answer\": \"On GoldenPi, you can invest in Utkarsh with a minimum of ₹1,000 and up to ₹1 Lakh per FD.\", \"question\": \"What is the investment limit for Utkarsh?\"}, {\"id\": \"efd65d4f-7bb4-4da4-9758-18e38e2178f3\", \"answer\": \"For Utkarsh FDs booked via GoldenPi, interest is paid at maturity only.\", \"question\": \"How is interest paid for Utkarsh FDs?\"}, {\"id\": \"b5ae60e4-7317-4a88-8254-a3a7571511f2\", \"answer\": \"Yes, all Utkarsh FDs on GoldenPi are RBI-regulated and insured by DICGC up to ₹5 Lakh per depositor.\", \"question\": \"Is my Utkarsh investment safe?\"}, {\"id\": \"239d0c30-656c-4309-8815-a0f8faa5f2a6\", \"answer\": \"On GoldenPi, you can invest in Utkarsh with min ₹1,000 and  max ₹1 Lakh per FD using the GoldenPi investment dashboard.\", \"question\": \"What is the investment limit for Utkarsh FDs?\"}, {\"id\": \"ea2136d3-ad30-4475-9b8c-cf96fbfa106b\", \"answer\": \"For Utkarsh FDs on GoldenPi, the  payout = at maturity only using the GoldenPi investment dashboard.\", \"question\": \"What interest payout options does Utkarsh offer?\"}, {\"id\": \"f0218b08-8fc1-4e1f-a526-a6ba8285419f\", \"answer\": \"Yes, Utkarsh FDs on GoldenPi are RBI regulated and insured up to ₹5 Lakh by DICGC using the GoldenPi investment dashboard.\", \"question\": \"Is it safe to invest in Utkarsh Bank?\"}]",
+    "2026-04-07 12:56:26.706+00",
+    "2026-04-07 14:14:19.217+00"
+  ],
+  [
+    "11c08e13-086d-4c42-ab0d-99ac4ec41cd5",
+    "493d7e20-7c26-487e-b8c1-f8d0bfb5521d",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "aadhaarVerificationResponse",
+    "[{\"id\": \"ce29309c-b3aa-4781-b24f-95398e80c986\", \"answer\": \"If verification fails while booking with Utkarsh, check your mobile link or contact GoldenPi support for help.\", \"question\": \"What happens if Aadhaar verification fails?\"}, {\"id\": \"3d3fc2a6-895c-455e-ab0a-26249287c36e\", \"answer\": \"Once verified on GoldenPi, your KYC for Utkarsh is valid for 15 years as per regulatory guidelines using the GoldenPi investment dashboard.\", \"question\": \"How long is my KYC valid?\"}, {\"id\": \"80964603-efd8-425b-8636-c93a2d93dce4\", \"answer\": \"A name mismatch will block your Utkarsh booking on GoldenPi; please ensure both documents have the same name.\", \"question\": \"What if my Aadhaar and PAN names mismatch?\"}, {\"id\": \"54eff00f-3785-4cf3-9cc5-2f78f6645e1f\", \"answer\": \"No, a physical copy is not needed on GoldenPi; we use digital OTP-based verification for Utkarsh FDs using the GoldenPi investment dashboard.\", \"question\": \"Do I need a physical Aadhaar copy?\"}, {\"id\": \"56a84a5e-d71e-459b-8adb-31fec24fd328\", \"answer\": \"If verification fails for your Utkarsh FD on GoldenPi, ensure your mobile number is linked to your Aadhaar using the GoldenPi investment dashboard.\", \"question\": \"What if my Aadhaar verification fails?\"}]",
+    "2026-04-07 12:56:26.715+00",
+    "2026-04-07 14:14:19.228+00"
+  ],
+  [
+    "e4527309-7325-43d8-adcf-8c2b0a5523d1",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "landingPage",
+    "[{\"id\": \"3a7572d4-fb3c-408e-8663-8adb496ac6c3\", \"answer\": \"This app allows you to book fixed deposits with Shivalik SF Bank entirely online through the Blostem Dev6 platform.\", \"question\": \"What is this product?\"}, {\"id\": \"9ff80b2d-1b22-4f68-bbc2-c28b3d92b0e9\", \"answer\": \"Yes, your deposits with Shivalik SF Bank are insured by the DICGC up to 5 lakh rupees per depositor.\", \"question\": \"Are my deposits safe?\"}, {\"id\": \"d0e4381c-28bc-4129-bfba-5e5efe8a2e34\", \"answer\": \"No, you can complete your Shivalik SF Bank FD booking digitally on this app without visiting a physical branch.\", \"question\": \"Do I need to visit a branch?\"}]",
+    "2026-04-08 01:17:03.482+00",
+    "2026-04-08 01:17:03.482+00"
+  ],
+  [
+    "94a8fe84-7a1d-49c3-b770-f7fb06a0edcd",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "mobileLogin",
+    "[{\"id\": \"a280ab05-9ea0-4381-a687-f9f414b44b79\", \"answer\": \"SIM binding is used on the Blostem Dev6 platform to link your mobile number securely to your Shivalik SF Bank account.\", \"question\": \"Why is my SIM being verified?\"}, {\"id\": \"bf243580-c154-41c9-9ece-7a8e83b450de\", \"answer\": \"Ensure you have a stable network to receive the OTP for your Shivalik SF Bank login on this app.\", \"question\": \"What if I do not receive the OTP?\"}, {\"id\": \"c55ff5f6-5ff8-43d3-bbb6-49bea795c5e4\", \"answer\": \"You have 3 attempts to enter the correct OTP before your login for Shivalik SF Bank is temporarily locked.\", \"question\": \"How many OTP attempts do I have?\"}]",
+    "2026-04-08 01:17:03.489+00",
+    "2026-04-08 01:17:03.489+00"
+  ],
+  [
+    "6d28a0f7-e65e-4999-ab55-39d2b987dbce",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "amountSelection",
+    "[{\"id\": \"6166e440-dab2-489f-b55c-1395b985f664\", \"answer\": \"The minimum amount required to open an FD with Shivalik SF Bank on this app is 1,000 rupees.\", \"question\": \"What is the minimum investment?\"}, {\"id\": \"dd60a830-a0c8-4d82-a4d2-96dc38e0d721\", \"answer\": \"On the Blostem Dev6 platform, the maximum limit per FD for Shivalik SF Bank is 20 Lakh.\", \"question\": \"What is the maximum I can invest?\"}, {\"id\": \"22f074d3-43ea-4f5e-8f93-73d9734c26db\", \"answer\": \"Interest rates for Shivalik SF Bank are determined by the bank and displayed on the selection screen based on your chosen tenure.\", \"question\": \"How are interest rates decided?\"}]",
+    "2026-04-08 01:17:03.494+00",
+    "2026-04-08 01:17:03.494+00"
+  ],
+  [
+    "6f38846c-f92f-45b1-99fa-f0a61828797c",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "personalDetails",
+    "[{\"id\": \"bea04ff3-47ef-4605-b4c5-ef9804c5a68d\", \"answer\": \"We collect your email address to send you the Shivalik SF Bank FD receipt and other official communications.\", \"question\": \"Why is my email required?\"}, {\"id\": \"ad64dd4f-cc9f-4980-b3b5-07dcd09500d8\", \"answer\": \"Your address is fetched from Aadhaar records during the Shivalik SF Bank KYC process on this app.\", \"question\": \"Can I change my address?\"}, {\"id\": \"48aaef2b-21fd-4c6e-9e8b-bf37beb3e5ed\", \"answer\": \"If the name displayed for Shivalik SF Bank is incorrect, ensure your official documents are updated and try again.\", \"question\": \"What if my name is wrong?\"}]",
+    "2026-04-08 01:17:03.501+00",
+    "2026-04-08 01:17:03.501+00"
+  ],
+  [
+    "0a17fd5d-998d-4a56-8340-ec767552e98d",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "nomineeDetails",
+    "[{\"id\": \"d3df03d9-c40a-4d7f-b9c9-81160bec3c6c\", \"answer\": \"Adding a nominee is recommended for your Shivalik SF Bank FD to ensure a smooth claim process later.\", \"question\": \"Is a nominee mandatory?\"}, {\"id\": \"4002d06c-80c5-41bc-ac78-5e12aa488b18\", \"answer\": \"The Blostem Dev6 platform allows you to add up to 4 nominees for your Shivalik SF Bank fixed deposit.\", \"question\": \"Can I add multiple nominees?\"}, {\"id\": \"50ae390e-0f29-4a95-be02-0b87cf9239e9\", \"answer\": \"You can update your nominee details for Shivalik SF Bank anytime through the portfolio section of this app.\", \"question\": \"How do I change my nominee?\"}]",
+    "2026-04-08 01:17:03.506+00",
+    "2026-04-08 01:17:03.506+00"
+  ],
+  [
+    "faccdffa-1d47-47f7-a6d6-08a0606b2b38",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "personalInfo",
+    "[{\"id\": \"87668a65-34e1-4ffd-9196-e1df02922af8\", \"answer\": \"You can view the current status of all your Shivalik SF Bank investments in the personal info and portfolio sections.\", \"question\": \"Where can I see my FD status?\"}, {\"id\": \"9d1104f9-a10b-4d81-a40a-0999a8605b90\", \"answer\": \"The payment history for your Shivalik SF Bank transactions is available under the personal info screen on this app.\", \"question\": \"How do I see past payments?\"}, {\"id\": \"14e7d7e3-3ac5-4293-a1c6-eae25e85f979\", \"answer\": \"Certain profile details for Shivalik SF Bank can be updated from the personal info section of the Blostem Dev6 platform.\", \"question\": \"Can I update my profile details?\"}]",
+    "2026-04-08 01:17:03.541+00",
+    "2026-04-08 01:17:03.541+00"
+  ],
+  [
+    "35eddadc-eb0b-467b-981a-697c50f5d025",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "20b6300b-062f-40f1-973e-121d159943e7",
+    "generalFaq",
+    "[{\"id\": \"7b436029-b6df-40aa-8f5d-41e7f0dcaeba\", \"answer\": \"For any support regarding your Shivalik SF Bank FD, please use the contact us section on this app.\", \"question\": \"Who should I contact for help?\"}, {\"id\": \"b945398f-e1d0-4548-b074-f7159ee7003e\", \"answer\": \"The Blostem Dev6 platform is available 24/7 for booking Shivalik SF Bank FDs, except during bank maintenance.\", \"question\": \"What are the app's working hours?\"}, {\"id\": \"7638c89a-52bd-4193-95f2-9b39a3e4d1f6\", \"answer\": \"Yes, we use industry-standard encryption to keep your data and Shivalik SF Bank investments safe.\", \"question\": \"Is this app secure?\"}]",
+    "2026-04-08 01:17:03.546+00",
+    "2026-04-08 01:17:03.546+00"
+  ],
+  [
+    "3b5e5c07-ff2a-4594-bd6b-e2aad80befdb",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "landingPage",
+    "[{\"id\": \"5dcc1e88-95ed-42eb-97c9-edc9069e416c\", \"answer\": \"This app allows you to book fixed deposits with Unity SF Bank entirely online through the Blostem Dev6 platform.\", \"question\": \"What is this product?\"}, {\"id\": \"5df7352d-e1b7-46ea-8b0a-1f94cd537a2f\", \"answer\": \"Yes, your deposits with Unity SF Bank are insured by the DICGC up to 5 lakh rupees per depositor.\", \"question\": \"Are my deposits safe?\"}, {\"id\": \"5f8bbd8c-c6cd-4768-a6ac-546749e7a492\", \"answer\": \"No, you can complete your Unity SF Bank FD booking digitally on this app without visiting a physical branch.\", \"question\": \"Do I need to visit a branch?\"}]",
+    "2026-04-08 01:17:03.551+00",
+    "2026-04-08 01:17:03.551+00"
+  ],
+  [
+    "5a92e638-5b2b-4c91-a78a-f83955e16758",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "mobileLogin",
+    "[{\"id\": \"7420a1d8-b74c-40c4-9e07-6edd2b735047\", \"answer\": \"SIM binding is used on the Blostem Dev6 platform to link your mobile number securely to your Unity SF Bank account.\", \"question\": \"Why is my SIM being verified?\"}, {\"id\": \"509d4b13-b42d-47dc-aff1-a8a421b075cd\", \"answer\": \"Ensure you have a stable network to receive the OTP for your Unity SF Bank login on this app.\", \"question\": \"What if I do not receive the OTP?\"}, {\"id\": \"5e39402f-86f1-475c-9c12-56dfdc36b992\", \"answer\": \"You have 3 attempts to enter the correct OTP before your login for Unity SF Bank is temporarily locked.\", \"question\": \"How many OTP attempts do I have?\"}]",
+    "2026-04-08 01:17:03.554+00",
+    "2026-04-08 01:17:03.554+00"
+  ],
+  [
+    "deb6a26a-3d79-4e5f-9566-0bb140168a53",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "amountSelection",
+    "[{\"id\": \"1db14c8e-7909-4178-967c-0e7dae0cd1aa\", \"answer\": \"The minimum amount required to open an FD with Unity SF Bank on this app is 1,000 rupees.\", \"question\": \"What is the minimum investment?\"}, {\"id\": \"2063a525-da8b-4413-84b0-ccf5039853de\", \"answer\": \"On the Blostem Dev6 platform, the maximum limit per FD for Unity SF Bank is 2 Crore.\", \"question\": \"What is the maximum I can invest?\"}, {\"id\": \"1361ffbb-fa62-44d7-a876-cc76f0347220\", \"answer\": \"Interest rates for Unity SF Bank are determined by the bank and displayed on the selection screen based on your chosen tenure.\", \"question\": \"How are interest rates decided?\"}]",
+    "2026-04-08 01:17:03.559+00",
+    "2026-04-08 01:17:03.559+00"
+  ],
+  [
+    "8e52ddc0-f702-4d43-a082-787ea9b75c13",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "personalDetails",
+    "[{\"id\": \"a30907f8-b08c-4d3c-bd88-e8ab57396c7e\", \"answer\": \"We collect your email address to send you the Unity SF Bank FD receipt and other official communications.\", \"question\": \"Why is my email required?\"}, {\"id\": \"5adea97d-6973-4ae4-9a45-8ce2760cdfc4\", \"answer\": \"Your address is fetched from Aadhaar records during the Unity SF Bank KYC process on this app.\", \"question\": \"Can I change my address?\"}, {\"id\": \"f50db750-a5af-444e-a965-2442a6ab1c7e\", \"answer\": \"If the name displayed for Unity SF Bank is incorrect, ensure your official documents are updated and try again.\", \"question\": \"What if my name is wrong?\"}]",
+    "2026-04-08 01:17:03.563+00",
+    "2026-04-08 01:17:03.563+00"
+  ],
+  [
+    "948b7798-a85a-4b76-bff8-ee94f823f7ad",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "nomineeDetails",
+    "[{\"id\": \"6ffaf78d-db43-4372-9bcd-5b1f9933ec97\", \"answer\": \"Adding a nominee is recommended for your Unity SF Bank FD to ensure a smooth claim process later.\", \"question\": \"Is a nominee mandatory?\"}, {\"id\": \"682e209f-3bf2-4597-a796-67c1909121b6\", \"answer\": \"The Blostem Dev6 platform allows you to add up to 4 nominees for your Unity SF Bank fixed deposit.\", \"question\": \"Can I add multiple nominees?\"}, {\"id\": \"b77dc5ac-38de-4d14-8f4c-526723a2bb55\", \"answer\": \"You can update your nominee details for Unity SF Bank anytime through the portfolio section of this app.\", \"question\": \"How do I change my nominee?\"}]",
+    "2026-04-08 01:17:03.572+00",
+    "2026-04-08 01:17:03.572+00"
+  ],
+  [
+    "820ffc14-d9fd-4ef2-a80f-4a7a5339a5de",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "professionalDetails",
+    "[{\"id\": \"1b5a43e4-f5a0-4e68-9e9a-7e6a78a731b1\", \"answer\": \"Banks like Unity SF Bank require occupation and income details for regulatory AML compliance.\", \"question\": \"Why do you need my occupation?\"}, {\"id\": \"f39f3f47-1278-42a2-8be0-473ec26651ec\", \"answer\": \"This refers to the origin of the money you are investing in the Unity SF Bank FD through this app.\", \"question\": \"What is source of funds?\"}, {\"id\": \"d17293b8-059b-4675-88a6-d5944867685b\", \"answer\": \"No, your professional details do not change the interest rates offered by Unity SF Bank.\", \"question\": \"Does this affect my interest rate?\"}]",
+    "2026-04-08 01:17:03.576+00",
+    "2026-04-08 01:17:03.576+00"
+  ],
+  [
+    "800fb239-fce7-47e0-8244-b11027441c6b",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "paymentAndRefund",
+    "[{\"id\": \"42c1063f-c8cf-42b7-b44f-c19f3499bad7\", \"answer\": \"You can use UPI or Net Banking to fund your Unity SF Bank investment on the Blostem Dev6 platform.\", \"question\": \"What payment methods are available?\"}, {\"id\": \"5733de8e-db92-4561-8c26-b48bc7fea2cb\", \"answer\": \"Refunds for failed Unity SF Bank payments are typically processed within 5 to 7 working days.\", \"question\": \"How long do refunds take?\"}, {\"id\": \"366e3689-8bd8-4626-94c1-676ea6e07c0a\", \"answer\": \"No, only payments from your verified bank account via UPI or Net Banking are accepted for Unity SF Bank FDs.\", \"question\": \"Can I pay via credit card?\"}]",
+    "2026-04-08 01:17:03.58+00",
+    "2026-04-08 01:17:03.58+00"
+  ],
+  [
+    "f422847a-560c-480d-9803-46cbdcc6111e",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "withdrawalAmount",
+    "[{\"id\": \"fceb462e-0b8d-4b41-b4a2-caef6a443dda\", \"answer\": \"Yes, you can withdraw your Unity SF Bank FD early after the mandatory lock-in period, subject to a 1 percent penalty.\", \"question\": \"Is premature withdrawal allowed?\"}, {\"id\": \"6cf54d16-8eb6-43a2-a88e-24791ccb6926\", \"answer\": \"You can initiate a withdrawal for your Unity SF Bank FD from the portfolio section of the Blostem Dev6 platform.\", \"question\": \"How do I withdraw my money?\"}, {\"id\": \"25490878-a94d-4cc0-80c6-eb956a297183\", \"answer\": \"A standard 1 percent interest rate reduction penalty applies for early withdrawal from Unity SF Bank FDs.\", \"question\": \"Are there charges for withdrawal?\"}]",
+    "2026-04-08 01:17:03.585+00",
+    "2026-04-08 01:17:03.585+00"
+  ],
+  [
+    "ea46442a-c1ea-4aa5-b0f2-00b76f649af9",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "aadhaarVerificationResponse",
+    "[{\"id\": \"58e683c2-cd7f-46a6-84ec-8d3321802648\", \"answer\": \"Aadhaar verification for Unity SF Bank might fail if your mobile number is not linked or there is a name mismatch.\", \"question\": \"Why did my Aadhaar fail?\"}, {\"id\": \"e2164647-64a0-46d4-8492-b6df6d6fa367\", \"answer\": \"Yes, your Aadhaar details are encrypted and shared only with Unity SF Bank for KYC purposes.\", \"question\": \"Is my Aadhaar data safe?\"}, {\"id\": \"b71621e2-79d2-4170-8913-b516a703fe24\", \"answer\": \"Once completed on the Blostem Dev6 platform, your Unity SF Bank KYC is typically valid for several years.\", \"question\": \"How long is my KYC valid?\"}]",
+    "2026-04-08 01:17:03.59+00",
+    "2026-04-08 01:17:03.59+00"
+  ],
+  [
+    "f4a3b307-7afd-49b5-b935-7ea2f228b565",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "videoKyc",
+    "[{\"id\": \"7e46ac5d-1e48-40d6-991c-89ccaf12d2db\", \"answer\": \"Video KYC agents for Unity SF Bank are available between 8 AM to 11 PM daily.\", \"question\": \"When can I do Video KYC?\"}, {\"id\": \"a97f28ad-ffa5-421f-9aa2-d2853dfb634d\", \"answer\": \"Keep your original PAN card and Aadhaar ready for the Unity SF Bank Video KYC call on this app.\", \"question\": \"What documents are needed?\"}, {\"id\": \"795751e3-3356-45c6-8660-54085564b64e\", \"answer\": \"Yes, you can re-initiate the Video KYC process for Unity SF Bank from the app if your first attempt fails.\", \"question\": \"Can I retry VKYC if it fails?\"}]",
+    "2026-04-08 01:17:03.595+00",
+    "2026-04-08 01:17:03.595+00"
+  ],
+  [
+    "c3bf49c5-4c04-438f-8f0f-a548eef0261b",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "fdSummary",
+    "[{\"id\": \"b8d3849c-cf7a-4ff7-8988-273a774373cc\", \"answer\": \"This screen shows a final review of your Unity SF Bank FD details before you proceed to payment.\", \"question\": \"What is the summary screen?\"}, {\"id\": \"ea5b2451-f0cf-4926-83ce-3d6f05ff9bbd\", \"answer\": \"You can go back and edit your Unity SF Bank nominee or amount before confirming the summary on this app.\", \"question\": \"Can I edit details here?\"}, {\"id\": \"c0aeab04-8e31-436c-a459-1bca0e24f3b5\", \"answer\": \"No, the FD for Unity SF Bank is only confirmed once the payment and KYC are successfully completed.\", \"question\": \"Does this confirm my FD?\"}]",
+    "2026-04-08 01:17:03.599+00",
+    "2026-04-08 01:17:03.599+00"
+  ],
+  [
+    "ded8c5f0-a47b-4840-b50e-f3ef599b39a0",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "personalInfo",
+    "[{\"id\": \"12c8f8e0-fd02-4914-89fb-6f6d5404a1e4\", \"answer\": \"You can view the current status of all your Unity SF Bank investments in the personal info and portfolio sections.\", \"question\": \"Where can I see my FD status?\"}, {\"id\": \"6b9d8e43-5248-4ee6-a3de-7c1d2835b80d\", \"answer\": \"The payment history for your Unity SF Bank transactions is available under the personal info screen on this app.\", \"question\": \"How do I see past payments?\"}, {\"id\": \"b7020a0a-637f-4196-bd31-fafa8f0d30cb\", \"answer\": \"Certain profile details for Unity SF Bank can be updated from the personal info section of the Blostem Dev6 platform.\", \"question\": \"Can I update my profile details?\"}]",
+    "2026-04-08 01:17:03.604+00",
+    "2026-04-08 01:17:03.604+00"
+  ],
+  [
+    "bb631138-9fa0-4345-a23d-f2b28a77a577",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "038955a4-c578-4ffd-bce2-9cd97d695bff",
+    "generalFaq",
+    "[{\"id\": \"2dcdd775-8bd8-48dd-99ac-fcd117f30f7d\", \"answer\": \"For any support regarding your Unity SF Bank FD, please use the contact us section on this app.\", \"question\": \"Who should I contact for help?\"}, {\"id\": \"7473f73f-5154-424b-870f-814e4c23790c\", \"answer\": \"The Blostem Dev6 platform is available 24/7 for booking Unity SF Bank FDs, except during bank maintenance.\", \"question\": \"What are the app's working hours?\"}, {\"id\": \"54083880-f661-4e5f-b691-8a1339aa9874\", \"answer\": \"Yes, we use industry-standard encryption to keep your data and Unity SF Bank investments safe.\", \"question\": \"Is this app secure?\"}]",
+    "2026-04-08 01:17:03.608+00",
+    "2026-04-08 01:17:03.608+00"
+  ],
+  [
+    "8933a7be-7f1f-4084-b0f7-329b5420159a",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "landingPage",
+    "[{\"id\": \"6296e3ba-832b-40b6-88d9-8be0b68808b8\", \"answer\": \"This app allows you to book fixed deposits with Suryoday SF Bank entirely online through the Blostem Dev6 platform.\", \"question\": \"What is this product?\"}, {\"id\": \"dd9a8dc0-8516-4ad3-89d4-a58006cc3a75\", \"answer\": \"Yes, your deposits with Suryoday SF Bank are insured by the DICGC up to 5 lakh rupees per depositor.\", \"question\": \"Are my deposits safe?\"}, {\"id\": \"2e220522-d552-425d-bb14-d1eb295df83c\", \"answer\": \"No, you can complete your Suryoday SF Bank FD booking digitally on this app without visiting a physical branch.\", \"question\": \"Do I need to visit a branch?\"}]",
+    "2026-04-08 01:17:03.612+00",
+    "2026-04-08 01:17:03.612+00"
+  ],
+  [
+    "68d77d3b-894b-4c8b-9535-c435b4b65f72",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "mobileLogin",
+    "[{\"id\": \"b0ee2b8b-83bc-4b54-824b-069001d630cc\", \"answer\": \"SIM binding is used on the Blostem Dev6 platform to link your mobile number securely to your Suryoday SF Bank account.\", \"question\": \"Why is my SIM being verified?\"}, {\"id\": \"669c56cf-aae0-4aea-8783-f30085761677\", \"answer\": \"Ensure you have a stable network to receive the OTP for your Suryoday SF Bank login on this app.\", \"question\": \"What if I do not receive the OTP?\"}, {\"id\": \"4bbf4936-1bd9-4b7c-a5e7-42ca99620556\", \"answer\": \"You have 3 attempts to enter the correct OTP before your login for Suryoday SF Bank is temporarily locked.\", \"question\": \"How many OTP attempts do I have?\"}]",
+    "2026-04-08 01:17:03.616+00",
+    "2026-04-08 01:17:03.616+00"
+  ],
+  [
+    "aed3dc51-1308-4f81-9880-4a3c0b2c8af4",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "amountSelection",
+    "[{\"id\": \"21a56c5a-c2a9-47a2-abdf-2cb68e58f8ce\", \"answer\": \"The minimum amount required to open an FD with Suryoday SF Bank on this app is 1,000 rupees.\", \"question\": \"What is the minimum investment?\"}, {\"id\": \"427ce172-2ad8-482f-9c5d-7b56ff281070\", \"answer\": \"On the Blostem Dev6 platform, the maximum limit per FD for Suryoday SF Bank is 2 Crore.\", \"question\": \"What is the maximum I can invest?\"}, {\"id\": \"f9d53ab9-faae-4271-87d1-ca8a10cab98f\", \"answer\": \"Interest rates for Suryoday SF Bank are determined by the bank and displayed on the selection screen based on your chosen tenure.\", \"question\": \"How are interest rates decided?\"}]",
+    "2026-04-08 01:17:03.622+00",
+    "2026-04-08 01:17:03.622+00"
+  ],
+  [
+    "0acd48e6-64c8-40c6-a22d-a687b4addd07",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "personalDetails",
+    "[{\"id\": \"0aee25cf-0e13-4b1c-8013-75a45b183dba\", \"answer\": \"We collect your email address to send you the Suryoday SF Bank FD receipt and other official communications.\", \"question\": \"Why is my email required?\"}, {\"id\": \"1beefc86-ae2d-41f0-9f41-34a8b6ee79a8\", \"answer\": \"Your address is fetched from Aadhaar records during the Suryoday SF Bank KYC process on this app.\", \"question\": \"Can I change my address?\"}, {\"id\": \"6d72e9b1-be81-46b1-b6c8-29fa127f79b8\", \"answer\": \"If the name displayed for Suryoday SF Bank is incorrect, ensure your official documents are updated and try again.\", \"question\": \"What if my name is wrong?\"}]",
+    "2026-04-08 01:17:03.626+00",
+    "2026-04-08 01:17:03.626+00"
+  ],
+  [
+    "f451bfdf-4c80-410a-b2d1-f300c0d30dc2",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "nomineeDetails",
+    "[{\"id\": \"35cb0c6a-d089-41b4-9f6c-c3c81fce951a\", \"answer\": \"Adding a nominee is recommended for your Suryoday SF Bank FD to ensure a smooth claim process later.\", \"question\": \"Is a nominee mandatory?\"}, {\"id\": \"17d11c76-ab66-488c-87f8-d2b6b7a5584c\", \"answer\": \"The Blostem Dev6 platform allows you to add up to 4 nominees for your Suryoday SF Bank fixed deposit.\", \"question\": \"Can I add multiple nominees?\"}, {\"id\": \"9f4955ee-9ead-4655-9ca4-f5e032d6bdba\", \"answer\": \"You can update your nominee details for Suryoday SF Bank anytime through the portfolio section of this app.\", \"question\": \"How do I change my nominee?\"}]",
+    "2026-04-08 01:17:03.63+00",
+    "2026-04-08 01:17:03.63+00"
+  ],
+  [
+    "36d91f45-d7c0-41d3-83e0-47341c2a579f",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "professionalDetails",
+    "[{\"id\": \"9d2ad828-6fb3-41ba-906d-be75984723f7\", \"answer\": \"Banks like Suryoday SF Bank require occupation and income details for regulatory AML compliance.\", \"question\": \"Why do you need my occupation?\"}, {\"id\": \"42b6b93d-f77f-4a62-b25c-fecdc6b274a0\", \"answer\": \"This refers to the origin of the money you are investing in the Suryoday SF Bank FD through this app.\", \"question\": \"What is source of funds?\"}, {\"id\": \"495f0bcc-e89f-4bc9-9a24-67be4a3d19f4\", \"answer\": \"No, your professional details do not change the interest rates offered by Suryoday SF Bank.\", \"question\": \"Does this affect my interest rate?\"}]",
+    "2026-04-08 01:17:03.636+00",
+    "2026-04-08 01:17:03.636+00"
+  ],
+  [
+    "3b5fd6ba-09d0-4319-a80a-84540f088a47",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "paymentAndRefund",
+    "[{\"id\": \"099a4392-b09e-4a08-b18a-764b4fda5294\", \"answer\": \"You can use UPI or Net Banking to fund your Suryoday SF Bank investment on the Blostem Dev6 platform.\", \"question\": \"What payment methods are available?\"}, {\"id\": \"8753f149-024d-49d9-a9ec-4039aa1aa0a3\", \"answer\": \"Refunds for failed Suryoday SF Bank payments are typically processed within 5 to 7 working days.\", \"question\": \"How long do refunds take?\"}, {\"id\": \"379d7141-9317-40e8-9464-b1702bedcb7b\", \"answer\": \"No, only payments from your verified bank account via UPI or Net Banking are accepted for Suryoday SF Bank FDs.\", \"question\": \"Can I pay via credit card?\"}]",
+    "2026-04-08 01:17:03.64+00",
+    "2026-04-08 01:17:03.64+00"
+  ],
+  [
+    "8b29b476-87eb-4384-bbfe-624cd9bcc478",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "withdrawalAmount",
+    "[{\"id\": \"2b69f849-4307-49f2-9c1c-b0b594cd40df\", \"answer\": \"Yes, you can withdraw your Suryoday SF Bank FD early after the mandatory lock-in period, subject to a 1 percent penalty.\", \"question\": \"Is premature withdrawal allowed?\"}, {\"id\": \"db740860-7b71-46f4-97a1-ac07565b41a9\", \"answer\": \"You can initiate a withdrawal for your Suryoday SF Bank FD from the portfolio section of the Blostem Dev6 platform.\", \"question\": \"How do I withdraw my money?\"}, {\"id\": \"086d93a7-84da-4dea-9865-9659b22c5c94\", \"answer\": \"A standard 1 percent interest rate reduction penalty applies for early withdrawal from Suryoday SF Bank FDs.\", \"question\": \"Are there charges for withdrawal?\"}]",
+    "2026-04-08 01:17:03.645+00",
+    "2026-04-08 01:17:03.645+00"
+  ],
+  [
+    "f2ce1841-634d-4006-b45b-63aaa024cab7",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "aadhaarVerificationResponse",
+    "[{\"id\": \"6b4fe0ae-5886-425e-850a-635737d58c5c\", \"answer\": \"Aadhaar verification for Suryoday SF Bank might fail if your mobile number is not linked or there is a name mismatch.\", \"question\": \"Why did my Aadhaar fail?\"}, {\"id\": \"6579fdbc-8547-4641-8b45-9547956d7a2d\", \"answer\": \"Yes, your Aadhaar details are encrypted and shared only with Suryoday SF Bank for KYC purposes.\", \"question\": \"Is my Aadhaar data safe?\"}, {\"id\": \"607ee035-7681-4b37-ad16-55981d68fd2c\", \"answer\": \"Once completed on the Blostem Dev6 platform, your Suryoday SF Bank KYC is typically valid for several years.\", \"question\": \"How long is my KYC valid?\"}]",
+    "2026-04-08 01:17:03.65+00",
+    "2026-04-08 01:17:03.65+00"
+  ],
+  [
+    "bc70cb2f-1c3f-4659-94af-e0c6aba55dc5",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "videoKyc",
+    "[{\"id\": \"3b1aace0-1b17-46ce-be7c-1634aeddbf1c\", \"answer\": \"Video KYC agents for Suryoday SF Bank are available between 8 AM to 11 PM daily, but closed on Sundays.\", \"question\": \"When can I do Video KYC?\"}, {\"id\": \"70080bba-cfe6-4af2-929b-d06943166ce3\", \"answer\": \"Keep your original PAN card and Aadhaar ready for the Suryoday SF Bank Video KYC call on this app.\", \"question\": \"What documents are needed?\"}, {\"id\": \"0f801213-b4f0-4785-8109-f0c5980dd814\", \"answer\": \"Yes, you can re-initiate the Video KYC process for Suryoday SF Bank from the app if your first attempt fails.\", \"question\": \"Can I retry VKYC if it fails?\"}]",
+    "2026-04-08 01:17:03.655+00",
+    "2026-04-08 01:17:03.655+00"
+  ],
+  [
+    "342c9ed9-d07b-4c91-9322-7bb1f392e2a5",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "fdSummary",
+    "[{\"id\": \"70fe21b1-b54d-4416-9231-122b7bbbd767\", \"answer\": \"This screen shows a final review of your Suryoday SF Bank FD details before you proceed to payment.\", \"question\": \"What is the summary screen?\"}, {\"id\": \"f23c0ae2-9fc3-47e2-9949-762d2f868055\", \"answer\": \"You can go back and edit your Suryoday SF Bank nominee or amount before confirming the summary on this app.\", \"question\": \"Can I edit details here?\"}, {\"id\": \"0b941b77-4d2d-46a1-93d5-83916d045e36\", \"answer\": \"No, the FD for Suryoday SF Bank is only confirmed once the payment and KYC are successfully completed.\", \"question\": \"Does this confirm my FD?\"}]",
+    "2026-04-08 01:17:03.659+00",
+    "2026-04-08 01:17:03.659+00"
+  ],
+  [
+    "a028e789-c942-4beb-af26-c93ece2a6498",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "personalInfo",
+    "[{\"id\": \"2c54ad0f-456f-41fb-b7d6-6e3111785c84\", \"answer\": \"You can view the current status of all your Suryoday SF Bank investments in the personal info and portfolio sections.\", \"question\": \"Where can I see my FD status?\"}, {\"id\": \"2cd9611a-a697-4bce-96a5-844f6221512d\", \"answer\": \"The payment history for your Suryoday SF Bank transactions is available under the personal info screen on this app.\", \"question\": \"How do I see past payments?\"}, {\"id\": \"e00810ed-fc85-4403-8495-733eff45c10c\", \"answer\": \"Certain profile details for Suryoday SF Bank can be updated from the personal info section of the Blostem Dev6 platform.\", \"question\": \"Can I update my profile details?\"}]",
+    "2026-04-08 01:17:03.663+00",
+    "2026-04-08 01:17:03.663+00"
+  ],
+  [
+    "fbbca7a5-d2ef-4775-a1d6-173e32982f63",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "0e92913b-6ab2-408c-9ee0-eb99077d9fc0",
+    "generalFaq",
+    "[{\"id\": \"d27a1535-1cdf-4c97-b566-e5b49e7692ae\", \"answer\": \"For any support regarding your Suryoday SF Bank FD, please use the contact us section on this app.\", \"question\": \"Who should I contact for help?\"}, {\"id\": \"6f4d8d90-3ac8-412d-941a-28ac6695a4cd\", \"answer\": \"The Blostem Dev6 platform is available 24/7 for booking Suryoday SF Bank FDs, except during bank maintenance.\", \"question\": \"What are the app's working hours?\"}, {\"id\": \"dd22732e-f0c4-4a25-bd60-bd4795cae5b6\", \"answer\": \"Yes, we use industry-standard encryption to keep your data and Suryoday SF Bank investments safe.\", \"question\": \"Is this app secure?\"}]",
+    "2026-04-08 01:17:03.667+00",
+    "2026-04-08 01:17:03.667+00"
+  ],
+  [
+    "d75838bb-def3-4820-9f0e-5ce1e6c4ef2e",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "landingPage",
+    "[{\"id\": \"503ecfaa-2cb3-4189-874c-92489928396f\", \"answer\": \"This app allows you to book fixed deposits with Utkarsh SF Bank entirely online through the Blostem Dev6 platform.\", \"question\": \"What is this product?\"}, {\"id\": \"a0316a71-e642-4932-b27d-58000c9946f4\", \"answer\": \"Yes, your deposits with Utkarsh SF Bank are insured by the DICGC up to 5 lakh rupees per depositor.\", \"question\": \"Are my deposits safe?\"}, {\"id\": \"bffb6eda-790c-40c7-bf23-59afbe00446a\", \"answer\": \"No, you can complete your Utkarsh SF Bank FD booking digitally on this app without visiting a physical branch.\", \"question\": \"Do I need to visit a branch?\"}]",
+    "2026-04-08 01:17:03.672+00",
+    "2026-04-08 01:17:03.672+00"
+  ],
+  [
+    "be9cdbae-8a55-4fac-b176-119a93ba218e",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "mobileLogin",
+    "[{\"id\": \"308b5307-8853-4610-a6be-923a08862ad6\", \"answer\": \"SIM binding is used on the Blostem Dev6 platform to link your mobile number securely to your Utkarsh SF Bank account.\", \"question\": \"Why is my SIM being verified?\"}, {\"id\": \"9c1fc3ca-4912-49c1-bba8-e50d7ac82b58\", \"answer\": \"Ensure you have a stable network to receive the OTP for your Utkarsh SF Bank login on this app.\", \"question\": \"What if I do not receive the OTP?\"}, {\"id\": \"6b8890e4-cef1-42d9-b9e6-18676a60daaf\", \"answer\": \"You have 3 attempts to enter the correct OTP before your login for Utkarsh SF Bank is temporarily locked.\", \"question\": \"How many OTP attempts do I have?\"}]",
+    "2026-04-08 01:17:03.677+00",
+    "2026-04-08 01:17:03.677+00"
+  ],
+  [
+    "2e6cf95d-4667-4960-b222-88d1ea7280fd",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "amountSelection",
+    "[{\"id\": \"637daeef-685a-48a4-a221-21629549887a\", \"answer\": \"The minimum amount required to open an FD with Utkarsh SF Bank on this app is 1,000 rupees.\", \"question\": \"What is the minimum investment?\"}, {\"id\": \"873b6389-315e-4c8d-9527-7ba23b274194\", \"answer\": \"On the Blostem Dev6 platform, the maximum limit per FD for Utkarsh SF Bank is 1 Lakh.\", \"question\": \"What is the maximum I can invest?\"}, {\"id\": \"63446daa-2502-42ec-89ce-9e0148b42016\", \"answer\": \"Interest rates for Utkarsh SF Bank are determined by the bank and displayed on the selection screen based on your chosen tenure.\", \"question\": \"How are interest rates decided?\"}]",
+    "2026-04-08 01:17:03.682+00",
+    "2026-04-08 01:17:03.682+00"
+  ],
+  [
+    "11f7cd93-1192-412f-bf93-de90f43156d2",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "personalDetails",
+    "[{\"id\": \"13a13d7d-2ceb-44b7-9c55-1de5b84807be\", \"answer\": \"We collect your email address to send you the Utkarsh SF Bank FD receipt and other official communications.\", \"question\": \"Why is my email required?\"}, {\"id\": \"0e2d6862-f19a-4777-a43b-490e340ebee4\", \"answer\": \"Your address is fetched from Aadhaar records during the Utkarsh SF Bank KYC process on this app.\", \"question\": \"Can I change my address?\"}, {\"id\": \"77866e97-975c-43d9-a079-80aace3204a9\", \"answer\": \"If the name displayed for Utkarsh SF Bank is incorrect, ensure your official documents are updated and try again.\", \"question\": \"What if my name is wrong?\"}]",
+    "2026-04-08 01:17:03.687+00",
+    "2026-04-08 01:17:03.687+00"
+  ],
+  [
+    "bbf66b76-cf7a-4ccc-a12a-903327595463",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "nomineeDetails",
+    "[{\"id\": \"063bbc6e-ac65-469e-a138-f2458736cd7d\", \"answer\": \"Adding a nominee is recommended for your Utkarsh SF Bank FD to ensure a smooth claim process later.\", \"question\": \"Is a nominee mandatory?\"}, {\"id\": \"681e2e81-1f96-4bde-b1c4-a66d1c549004\", \"answer\": \"The Blostem Dev6 platform allows you to add up to 4 nominees for your Utkarsh SF Bank fixed deposit.\", \"question\": \"Can I add multiple nominees?\"}, {\"id\": \"b6d62467-bc64-4f67-9778-1a22cf56044f\", \"answer\": \"You can update your nominee details for Utkarsh SF Bank anytime through the portfolio section of this app.\", \"question\": \"How do I change my nominee?\"}]",
+    "2026-04-08 01:17:03.691+00",
+    "2026-04-08 01:17:03.691+00"
+  ],
+  [
+    "5e276945-b0e0-409e-a9bd-b64182645ac7",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "professionalDetails",
+    "[{\"id\": \"55fd3855-95b4-4e38-a15d-87de2be1f7ef\", \"answer\": \"Banks like Utkarsh SF Bank require occupation and income details for regulatory AML compliance.\", \"question\": \"Why do you need my occupation?\"}, {\"id\": \"c843c01c-fc0d-4302-a129-60be3d8aec79\", \"answer\": \"This refers to the origin of the money you are investing in the Utkarsh SF Bank FD through this app.\", \"question\": \"What is source of funds?\"}, {\"id\": \"c4bb649f-74bf-4105-a18f-7b7e6adbed28\", \"answer\": \"No, your professional details do not change the interest rates offered by Utkarsh SF Bank.\", \"question\": \"Does this affect my interest rate?\"}]",
+    "2026-04-08 01:17:03.696+00",
+    "2026-04-08 01:17:03.696+00"
+  ],
+  [
+    "8184d1b4-0b4a-47e3-b53d-5d03487f4466",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "paymentAndRefund",
+    "[{\"id\": \"28bba345-529a-4862-a676-dc050d233920\", \"answer\": \"You can use UPI or Net Banking to fund your Utkarsh SF Bank investment on the Blostem Dev6 platform.\", \"question\": \"What payment methods are available?\"}, {\"id\": \"8cb14f08-fad4-416c-811b-ddbb176f7380\", \"answer\": \"Refunds for failed Utkarsh SF Bank payments are typically processed within 5 to 7 working days.\", \"question\": \"How long do refunds take?\"}, {\"id\": \"10f07a17-127a-44fb-9b3f-a1cf8cd659a2\", \"answer\": \"No, only payments from your verified bank account via UPI or Net Banking are accepted for Utkarsh SF Bank FDs.\", \"question\": \"Can I pay via credit card?\"}]",
+    "2026-04-08 01:17:03.701+00",
+    "2026-04-08 01:17:03.701+00"
+  ],
+  [
+    "503fe6fd-2276-44f8-8e8d-b8f584a45565",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "withdrawalAmount",
+    "[{\"id\": \"5d6c5c3c-5169-47da-8370-4a5e34af8628\", \"answer\": \"No, Utkarsh SF Bank FDs on this app follow a refund-only policy and do not allow premature withdrawal.\", \"question\": \"Can I withdraw early?\"}, {\"id\": \"76ba9459-9c85-4f9d-bb9b-27e7c8e03b08\", \"answer\": \"Premature withdrawal is not supported for Utkarsh SF Bank on the Blostem Dev6 platform; funds are credited only at maturity.\", \"question\": \"What happens if I need money early?\"}, {\"id\": \"f627f88b-5906-4642-92bf-c9c827b15fa9\", \"answer\": \"Partial withdrawal is not available for Utkarsh SF Bank FDs; the full amount is refunded at maturity.\", \"question\": \"Is partial withdrawal allowed?\"}]",
+    "2026-04-08 01:17:03.705+00",
+    "2026-04-08 01:17:03.705+00"
+  ],
+  [
+    "7b559eae-6f86-4614-b9e4-35a4ff7ba1d4",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "aadhaarVerificationResponse",
+    "[{\"id\": \"ab1bba28-1506-4965-aeee-ec1739d8d3eb\", \"answer\": \"Aadhaar verification for Utkarsh SF Bank might fail if your mobile number is not linked or there is a name mismatch.\", \"question\": \"Why did my Aadhaar fail?\"}, {\"id\": \"8f131c0f-460c-4f78-81ea-93e91d5d838c\", \"answer\": \"Yes, your Aadhaar details are encrypted and shared only with Utkarsh SF Bank for KYC purposes.\", \"question\": \"Is my Aadhaar data safe?\"}, {\"id\": \"0de19b21-78dd-4ab0-8b4f-3333e34245ce\", \"answer\": \"Once completed on the Blostem Dev6 platform, your Utkarsh SF Bank KYC is typically valid for several years.\", \"question\": \"How long is my KYC valid?\"}]",
+    "2026-04-08 01:17:03.711+00",
+    "2026-04-08 01:17:03.711+00"
+  ],
+  [
+    "085e89ee-cc47-4523-81a4-6c138b939082",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "videoKyc",
+    "[{\"id\": \"9b9c7081-cadb-44fe-9cd5-a53754373794\", \"answer\": \"Video KYC agents for Utkarsh SF Bank are available between 8 AM to 11 PM daily.\", \"question\": \"When can I do Video KYC?\"}, {\"id\": \"4e7d4d83-6762-415e-be42-61f5f57bf4ec\", \"answer\": \"Keep your original PAN card and Aadhaar ready for the Utkarsh SF Bank Video KYC call on this app.\", \"question\": \"What documents are needed?\"}, {\"id\": \"4e0722b6-d8f9-430c-93ce-24d2243be49b\", \"answer\": \"Yes, you can re-initiate the Video KYC process for Utkarsh SF Bank from the app if your first attempt fails.\", \"question\": \"Can I retry VKYC if it fails?\"}]",
+    "2026-04-08 01:17:03.716+00",
+    "2026-04-08 01:17:03.716+00"
+  ],
+  [
+    "68c5bab0-b50d-4a38-b1c6-f287fad5f310",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "fdSummary",
+    "[{\"id\": \"637403dd-bbde-40a1-930a-08a70fb4dca7\", \"answer\": \"This screen shows a final review of your Utkarsh SF Bank FD details before you proceed to payment.\", \"question\": \"What is the summary screen?\"}, {\"id\": \"c31ff5c3-fdba-4383-a6ce-28a657f31dfd\", \"answer\": \"You can go back and edit your Utkarsh SF Bank nominee or amount before confirming the summary on this app.\", \"question\": \"Can I edit details here?\"}, {\"id\": \"4383a22f-f793-4cc0-811e-e4234b1c21e0\", \"answer\": \"No, the FD for Utkarsh SF Bank is only confirmed once the payment and KYC are successfully completed.\", \"question\": \"Does this confirm my FD?\"}]",
+    "2026-04-08 01:17:03.722+00",
+    "2026-04-08 01:17:03.722+00"
+  ],
+  [
+    "28fde47a-15dd-48ff-bf97-e765bfb42108",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "personalInfo",
+    "[{\"id\": \"5ec219f4-3767-430a-92ed-d47606af9845\", \"answer\": \"You can view the current status of all your Utkarsh SF Bank investments in the personal info and portfolio sections.\", \"question\": \"Where can I see my FD status?\"}, {\"id\": \"70f29b0e-05ad-4036-9582-26534c580df9\", \"answer\": \"The payment history for your Utkarsh SF Bank transactions is available under the personal info screen on this app.\", \"question\": \"How do I see past payments?\"}, {\"id\": \"51900f7f-50ca-4952-901a-c527e3298351\", \"answer\": \"Certain profile details for Utkarsh SF Bank can be updated from the personal info section of the Blostem Dev6 platform.\", \"question\": \"Can I update my profile details?\"}]",
+    "2026-04-08 01:17:03.726+00",
+    "2026-04-08 01:17:03.726+00"
+  ],
+  [
+    "1b636fe5-b8bc-46ec-ae8c-514ccdc84390",
+    "d4cc6f5e-ad6d-4cd7-b27c-31afa94a6da0",
+    "013962ad-42b0-4e30-9cd5-789104a6686a",
+    "generalFaq",
+    "[{\"id\": \"d63957cb-96ad-42ed-b8eb-fd24ee0e1623\", \"answer\": \"For any support regarding your Utkarsh SF Bank FD, please use the contact us section on this app.\", \"question\": \"Who should I contact for help?\"}, {\"id\": \"d3396cc8-a953-4d53-a416-36a7e0e45c7b\", \"answer\": \"The Blostem Dev6 platform is available 24/7 for booking Utkarsh SF Bank FDs, except during bank maintenance.\", \"question\": \"What are the app's working hours?\"}, {\"id\": \"073b030a-4af6-4158-861f-99b7b0d83ece\", \"answer\": \"Yes, we use industry-standard encryption to keep your data and Utkarsh SF Bank investments safe.\", \"question\": \"Is this app secure?\"}]",
+    "2026-04-08 01:17:03.731+00",
+    "2026-04-08 01:17:03.731+00"
+  ]
+]
